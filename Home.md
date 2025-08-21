@@ -1,3 +1,6 @@
-Bienvenidos a la Wiki de ClinicFlow
--Dailys
--Enlace al IEEE830
+## Bienvenidos a la Wiki de ClinicFlow
+Aquí iremos dejando registro de:
+
+- Nuestras Ceremonias Scrum
+
+- Documentación
