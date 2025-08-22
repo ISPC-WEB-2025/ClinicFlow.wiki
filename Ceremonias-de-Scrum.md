@@ -16,6 +16,8 @@ Definición de criterios de aceptación: Para cada user story y tarea
 
 Establecimiento de fechas: Calendarización de reuniones y entregables
 
+Definición del flujo de la aplicación para el armado de diagramas
+
 ### Acuerdos:
 
 ✅ US01-TK01: Crear repositorio GitHub (María Elena) - Para el 19/08
