@@ -48,6 +48,8 @@ Comunicación diaria por WhatsApp a las 20:00 hs.
 
 Reunión de revisión el viernes 22/08 a las 18:00 hs.
 
+Meet para coordinar la producción del video necesario para el sprint.
+
 Todos deben actualizar sus tareas en el tablero Kanban de GitHub.
 
 Llegar a la reunión de revisión con el estado de las tareas al día.
