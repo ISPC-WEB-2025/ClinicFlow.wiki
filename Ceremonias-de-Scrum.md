@@ -1,6 +1,6 @@
 # 📋 Sprint 0: Configuración Inicial y Documentación (13/08/25 - 24/08/25)
 ## 🎯 Sprint Planning - Lunes 18/08/2025 (21:00 hs - Google Meet)
-Asistentes: Miguel Flores, Tomás Nieto, Brenda Pogliano, Aylén Bartolino, María Elena Ponce, Virginia García
+Asistentes: Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
 
 Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, documentación base y planificación del proyecto
 
