@@ -6,6 +6,9 @@
 #### Estructura de menú
 _Home - Producto - Servicios - Precios - Contacto_
 
+<img width="452" height="512" alt="image" src="https://github.com/user-attachments/assets/22f37c31-671c-4645-8485-db5294fc93bf" />
+
+
 ### Backend
 #### Diagrama DER conceptual
 #### Diagrama DER lógico
