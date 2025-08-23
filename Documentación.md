@@ -16,10 +16,9 @@ _Home - Producto - Servicios - Precios - Contacto_
 #### Diagrama de clases
 
 
-
-
 ## APP ClinicFlow
-
-### Diagrama DER conceptual
-### Diagrama DER lógico
-### Diagrama de clases
+### Frontend
+### Backend
+#### Diagrama DER conceptual
+#### Diagrama DER lógico
+#### Diagrama de clases
