@@ -11,7 +11,7 @@ Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrol
 - Tomas Nicolas Nieto
 - Miguel Flores
 
-En esta Wiki iremos dejando registro de:
+## En esta Wiki iremos dejando registro de:
 
 - [Nuestras Ceremonias Scrum](Ceremonias-de-Scrum)
 
