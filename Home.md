@@ -1,5 +1,17 @@
 ## Bienvenidos a la Wiki de ClinicFlow
-Aquí iremos dejando registro de:
+Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrollo Web y Aplicaciones Móviles en el ISPC.
+
+## Estamos conformados de la siguiente manera:
+### Equipo FrontEnd
+- Aylen Bartolino Luna
+- María Elena Haydeé Ponce
+- Brenda Pogliano
+### Equipo Backend
+- Virginia García
+- Tomas Nicolas Nieto
+- Miguel Flores
+
+En esta Wiki iremos dejando registro de:
 
 - [Nuestras Ceremonias Scrum](Ceremonias-de-Scrum)
 
