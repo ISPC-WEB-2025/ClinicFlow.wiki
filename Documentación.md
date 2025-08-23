@@ -4,7 +4,7 @@
 ## E-commerce
 ### Frontend
 #### Estructura de menú
-**Home - Producto - Servicios - Precios - Contacto**
+_Home - Producto - Servicios - Precios - Contacto_
 
 ### Backend
 #### Diagrama DER conceptual
