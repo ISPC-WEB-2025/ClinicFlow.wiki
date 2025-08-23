@@ -85,3 +85,14 @@ Miguel: 🔄 TK06 - Revisando diagrama de clases con Aylén
 
 Todo equipo: ✅ TK07 - Estructura frontend definida en sesión colaborativa
 
+
+## 🎯 Sprint Planning - Viernes 22/08/2025 (19:30 hs - Google Meet)
+Asistentes: Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
+
+Objetivo: Planificación del Sprint 0- Diagramas y estructura del proyecto 
+
+### Temas tratados:
+Repartos de tareas y pasos a seguir según el alcance del proyecto.
+
+
+
