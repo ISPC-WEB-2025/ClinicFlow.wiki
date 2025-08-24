@@ -16,3 +16,5 @@ Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrol
 - [Nuestras Ceremonias Scrum](Ceremonias-de-Scrum)
 
 - [Documentación](Documentación)
+
+- [Video solicitado para el sprint 00] (
