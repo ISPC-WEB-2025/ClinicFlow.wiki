@@ -17,4 +17,4 @@ Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrol
 
 - [Documentación](Documentación)
 
-- [Video solicitado para el sprint 00](url)
+- [Video solicitado para el sprint 00](https://github.com/ISPC-WEB-2025/ClinicFlow/wiki/Video-pedido-para-el-sprint-00)
