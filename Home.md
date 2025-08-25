@@ -21,7 +21,7 @@ Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrol
 ## E-commerce de ClinicFlow
 ### Servicios a comercializar
 
-**1. Plan Básico** (Para consultorios pequeños o independientes)
+### **1. Plan Básico** (Para consultorios pequeños o independientes)
 Precio: $XX/mes (o anualidad con descuento)
 Características:
 Hasta 5 usuarios.
@@ -32,7 +32,7 @@ Historial por paciente.
 Soporte por correo electrónico.
 Almacenamiento: 1 GB.
 
-**2. Plan Estándar** (Para clínicas o centros médicos medianos)
+### **2. Plan Estándar** (Para clínicas o centros médicos medianos)
 Precio: $XXX/mes
 Características:
 Hasta 20 usuarios.
@@ -44,7 +44,7 @@ Notificaciones de egresos pendientes.
 Soporte prioritario (chat + email).
 Almacenamiento: 5 GB.
 
-**3. Plan Premium** (Para hospitales o redes de salud)
+### **3. Plan Premium** (Para hospitales o redes de salud)
 Precio: Personalizado (cotización anual)
 Características:
 Usuarios ilimitados.
@@ -56,7 +56,7 @@ Soporte 24/7 con asistencia remota.
 Capacitación inicial incluida.
 Almacenamiento escalable.
 
-**4. Plan Personalizado** (A demanda) 
+### **4. Plan Personalizado** (A demanda) 
 Precio: Único + mantenimiento anual
 Características:
 Instalación en servidores del cliente.
