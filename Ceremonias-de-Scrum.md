@@ -1,24 +1,22 @@
-# 📋 Sprint 0: Configuración Inicial y Documentación (13/08/25 - 24/08/25)
-## 🎯 Sprint Planning - Lunes 18/08/2025 (21:00 hs - Google Meet)
+# Ceremonias de Scrum
+
+## 📋 Sprint 0: Configuración Inicial y Documentación (13/08/25 - 24/08/25)
+
+### 🎯 Sprint Planning - Lunes 18/08/2025 (21:00 hs - Google Meet)
 Asistentes: Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
 
 Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, documentación base y planificación del proyecto
 
-### Temas tratados:
+#### Temas tratados:
 
-Presentación del Sprint 0: Revisión de objetivos y entregables esperados
+- Presentación del Sprint 0: Revisión de objetivos y entregables esperados
+- Análisis de User Stories: US00, US01, US02 y su desglose en tareas
+- Reparto de tareas: Asignación específica basada en habilidades y disponibilidad
+- Definición de criterios de aceptación: Para cada user story y tarea
+- Establecimiento de fechas: Calendarización de reuniones y entregables
+- Definición del flujo de la aplicación para el armado de diagramas
 
-Análisis de User Stories: US00, US01, US02 y su desglose en tareas
-
-Reparto de tareas: Asignación específica basada en habilidades y disponibilidad
-
-Definición de criterios de aceptación: Para cada user story y tarea
-
-Establecimiento de fechas: Calendarización de reuniones y entregables
-
-Definición del flujo de la aplicación para el armado de diagramas
-
-### Acuerdos:
+#### Acuerdos:
 
 ✅ US01-TK01: Crear repositorio GitHub (María Elena) - Para el 19/08
 
@@ -42,57 +40,43 @@ Definición del flujo de la aplicación para el armado de diagramas
 
 📝 US00-TK11: Wiki del proyecto (Todo el equipo) - Para el 23/08
 
-### Compromisos:
+#### Compromisos:
 
-Comunicación diaria por WhatsApp a las 20:00 hs.
+- Comunicación diaria por WhatsApp a las 20:00 hs.
+- Reunión de revisión el viernes 22/08 a las 18:00 hs.
+- Meet para coordinar la producción del video necesario para el sprint (sábado 23/08 a la mañana, ver horario por whatsapp).
+- Todos deben actualizar sus tareas en el tablero Kanban de GitHub.
+- Llegar a la reunión de revisión con el estado de las tareas al día.
 
-Reunión de revisión el viernes 22/08 a las 18:00 hs.
+### 📞 Daily Standups - Seguimiento por WhatsApp
 
-Meet para coordinar la producción del video necesario para el sprint (sábado 23/08 a la mañana, ver horario por whatsapp).
+#### Martes 19/08/2025 (20:00 hs)
 
-Todos deben actualizar sus tareas en el tablero Kanban de GitHub.
-
-Llegar a la reunión de revisión con el estado de las tareas al día.
-
-## 📞 Daily Standups - Seguimiento por WhatsApp
-### Martes 19/08/2025 (20:00 hs)
-
-María Elena (SM): ✅ TK01, TK02, TK09 completados. Repositorio creado: https://github.com/ISPC-WEB-2025/ClinicFlow
-
-Tomás: ✅ TK05 - Diagrama ER avanzado en 80%
-
-Brenda: 🔄 Colaborando en TK05 y TK04
-
-Aylén: 🔄 TK06 - Investigando estructura clases Python
-
-Miguel: 🔄 Revisando documentación para TK06
-
-Virginia: ✅ TK08 - README iniciado con estructura base
+- María Elena (SM): ✅ TK01, TK02, TK09 completados. Repositorio creado: https://github.com/ISPC-WEB-2025/ClinicFlow
+- Tomás: ✅ TK05 - Diagrama ER avanzado en 80%
+- Brenda: 🔄 Colaborando en TK05 y TK04
+- Aylén: 🔄 TK06 - Investigando estructura clases Python
+- Miguel: 🔄 Revisando documentación para TK06
+- Virginia: ✅ TK08 - README iniciado con estructura base
 
 ### Miércoles 20/08/2025 (20:00 hs)
 
-Tomás: ✅ TK05 - Diagrama ER completado y compartido
-
-Brenda: ✅ TK04 - Sección requisitos funcionales documentada
-
-Aylén: 🔄 TK06 - Diagrama de clases en progreso (50%)
-
-María Elena: ✅ TK04 - IEEE 830 al 70%, introducción y alcance completados
-
-Virginia: ✅ TK08 - README al 60% con información del equipo
-
-Miguel: 🔄 TK06 - Revisando diagrama de clases con Aylén
-
-Todo equipo: ✅ TK07 - Estructura frontend definida en sesión colaborativa
+- Tomás: ✅ TK05 - Diagrama ER completado y compartido
+- Brenda: ✅ TK04 - Sección requisitos funcionales documentada
+- Aylén: 🔄 TK06 - Diagrama de clases en progreso (50%)
+- María Elena: ✅ TK04 - IEEE 830 al 70%, introducción y alcance completados
+- Virginia: ✅ TK08 - README al 60% con información del equipo
+- Miguel: 🔄 TK06 - Revisando diagrama de clases con Aylén
+- Todo equipo: ✅ TK07 - Estructura frontend definida en sesión colaborativa
 
 
-## 🎯 Sprint Daily Standup - Viernes 22/08/2025 (19:30 hs - Google Meet)
-Asistentes: Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
+### 🎯 Sprint Daily Standup - Viernes 22/08/2025 (19:30 hs - Google Meet)
 
-Objetivo: Planificación del Sprint 0- Diagramas y estructura del proyecto 
-
-### Temas tratados:
-Repartos de tareas y pasos a seguir según el alcance del proyecto.
+- Asistentes: 
+  - Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
+- Objetivo: Planificación del Sprint 0- Diagramas y estructura del proyecto 
+- Temas tratados:
+  - Repartos de tareas y pasos a seguir según el alcance del proyecto.
 
 
 
