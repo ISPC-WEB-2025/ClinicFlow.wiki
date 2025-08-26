@@ -1,6 +1,12 @@
 ## Bienvenidos a la Wiki de ClinicFlow
 Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrollo Web y Aplicaciones Móviles en el ISPC.
 
+## Historia del proyecto
+Originalmente pensamos el desarrollo de un Sistema de Gestion de Internaciones para Clínicas y Sanatorios. Luego de rever los requerimientos de la carrera, nos centramos en desarrollar la Landing de la empresa y, en ella, plantear un apartado para la comercialización de los planes de nuestra aplicación original.
+
+Debido a este desarrollo, en nuestro repositorio se encuentran documentados tanto los diagramas de la App como los diagramas de la Página Web (futuro e-commerce), debidamente separados en carpetas.
+
+
 ## En esta Wiki iremos dejando registro de:
 
 - [Nuestras Ceremonias Scrum](Ceremonias-de-Scrum)
