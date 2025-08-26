@@ -7,7 +7,9 @@ Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrol
 
 - [Documentación](Documentación)
 
-- [Integrantes del equipo y roles](Integrantes del equipo y roles)
+- [Integrantes del Equipo y Roles](Integrantes-del-Equipo-y-Roles)
+
+- [Servicio a comercializar](Servicios-a-comercializar)
 
 - [Video solicitado para el sprint 00](https://github.com/ISPC-WEB-2025/ClinicFlow/wiki/Video-pedido-para-el-sprint-00)
 ## Estamos conformados de la siguiente manera:
