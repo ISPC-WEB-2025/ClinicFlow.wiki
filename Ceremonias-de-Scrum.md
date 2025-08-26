@@ -79,4 +79,12 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
   - Repartos de tareas y pasos a seguir según el alcance del proyecto.
 
 
+### 🎯 Sprint Daily Standup - Martes 26/08/2025 (19:30 hs - Google Meet)
+
+- Asistentes: 
+  - Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
+- Objetivo: Reenfoque del Proyecto
+
+-Descripción: Debido a los requerimientos y orientaciones de los docentes de Programación I y Programación Web, se procede a editar el README, IEEE830 Y WIKI, para aclarar que el proyecto se tratará de desarrollar una web comercial para ClinicFlow y ya no ClinicFlow como app.
+
 
