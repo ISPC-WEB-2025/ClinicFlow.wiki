@@ -20,10 +20,3 @@ _Home - Producto - Servicios - Precios - Contacto_
 #### Diagrama de clases
 <img width="1600" height="1114" alt="image" src="https://github.com/user-attachments/assets/5774361a-071e-49b4-8ce1-60b7dc051fd3" />
 
-
-## APP ClinicFlow (futuro desarollo)
-### Frontend
-### Backend
-#### Diagrama DER conceptual
-#### Diagrama DER lógico
-#### Diagrama de clases
