@@ -1,16 +1,14 @@
-## Bienvenidos a la Wiki de ClinicFlow
-Esta Wiki sirve para centralizar toda la documentación, procesos y responsabilidades del equipo durante el desarrollo del proyecto
-## Historia del proyecto
-ClinicFlow es un portafolio profesional desarrollado en WordPress, basado en un sistema académico de gestión de internaciones que evolucionó hacia una Landing Page profesional.
+## Bienvenidos a la Wiki de ClinicFlow 
+Somos un equipo de desarrolladores que estan cursando la Tecnicatura en Desarrollo Web y Aplicaciones Móviles en el ISPC.
+ ## Historia del proyecto 
+Originalmente pensamos el desarrollo de un Sistema de Gestion de Internaciones para Clínicas y Sanatorios. Luego de rever los requerimientos de la carrera, nos centramos en desarrollar la Landing de la empresa y, en ella, plantear un apartado para la comercialización de los planes de nuestra aplicación original. Debido a este desarrollo, en nuestro repositorio se encuentran documentados tanto los diagramas de la App como los diagramas de la Página Web (futuro e-commerce), debidamente separados en carpetas. 
 
-Debido a este desarrollo, en nuestro repositorio se encuentran documentados tanto los diagramas de la App como los diagramas de la Página Web (futuro e-commerce), debidamente separados en carpetas.
-
-
-## En esta Wiki iremos dejando registro de:
-
--[Documentacion](Documentacion)
-- [Seremonias Scrum](Registro-de Ceremonias‐Sprint 0)
-- [Responsabilidades de Cada miembro] (Responsabilidades-de-cada-miembro)
+## En esta Wiki iremos dejando registro de: 
+- [Nuestras Ceremonias Scrum](Ceremonias-de-Scrum) - 
+[Documentación](Documentación) 
+- [Integrantes del Equipo y Roles](Integrantes-del-Equipo-y-Roles)
+ - [Servicio a comercializar](Servicios-a-comercializar)
+ - [Video solicitado para el sprint 00](https://github.com/ISPC-WEB-2025/ClinicFlow/wiki/Video-pedido-para-el-sprint-00)
 
 
 
