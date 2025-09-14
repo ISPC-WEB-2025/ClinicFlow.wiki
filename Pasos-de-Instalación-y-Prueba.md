@@ -40,15 +40,15 @@ ClinicFlow/
 
 ## 🖥️ Frontend
 - Clonar el repositorio
-bash
+bash  
 git clone https://github.com/ISPC-WEB-2025/ClinicFlow.git
 - Navegar al directorio del proyecto
-bash
+bash  
 cd ClinicFlow
 - Visualizar el frontend
 Navega a la carpeta frontend:
 
-bash
+bash  
 cd front
 ### 🔹 Opción Local
 Abrir el archivo index.html directamente en tu navegador web
