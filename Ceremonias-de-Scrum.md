@@ -100,12 +100,14 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 ✅ Planificación del proyecto - Definición de user stories y backlog inicial
 
 ## 📊 Sprint Retrospective (09/09/2025)
+
 ### ¿Qué salió bien?
 - Colaboración efectiva en la elaboración de documentación técnica
 - Cumplimiento de plazos para la mayoría de los entregables
 - Comunicación constante mediante reuniones diarias virtuales
 - Distribución equilibrada de tareas según habilidades del equipo
 - Calidad de documentación IEEE 830 cumpliendo con el estándar
+
 ### ¿Qué podemos mejorar?
 - Configuración de permisos en GitHub - Los miembros deben ser visibles públicamente
 - Coherencia conceptual - Unificar terminología entre suscripciones y productos en diagramas
@@ -199,7 +201,9 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 
 **Brenda (Frontend):**  
 
-**Aylen (Frontend):**  
+**Aylén (Frontend):**  
+- Corregí issues de compatibilidad mobile en el formulario. 
+- Mejoré estilos.
 
 **Virginia (Backend):** 
  
@@ -216,20 +220,27 @@ Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Tr
 **Brenda (Frontend):**  
 
 **Aylen (Frontend):**  
-
+- Implementé feedback visual en el formulario de contacto. Validaciones mejoradas.
 
 **Virginia (Backend):**  
 
 ### 🎯 Sprint Daily Standup 12/09/2025 (20:00 hs)
+
 **Maria Elena (Scrum Master - Frontend):**  
 Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830, Wiki y Readme.  
+
 **Miguel (Backend):**  
+
 **Tomas (Backend):**   
 - Optimización final del código. Documentación de funciones y módulos.
-**Brenda (Frontend):**  
-**Aylen (Frontend):**  
-**Virginia (Backend):**  
 
+**Brenda (Frontend):**  
+
+**Aylén (Frontend):**  
+- Verificación de accesibilidad en formularios. 
+- Últimos ajustes de estilos.
+
+**Virginia (Backend):** 
 
 
 ## 🔍 Sprint Review (15/09/2025)
