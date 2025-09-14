@@ -1,13 +1,11 @@
-# Ceremonias de Scrum
+# 📋 Sprint 0: Configuración Inicial y Documentación (13/08/25 - 24/08/25)
 
-## 📋 Sprint 0: Configuración Inicial y Documentación (13/08/25 - 24/08/25)
-
-### 🎯 Sprint Planning - Lunes 18/08/2025 (21:00 hs - Google Meet)
+## 🎯 Sprint Planning - Lunes 18/08/2025 (21:00 hs - Google Meet)
 Asistentes: Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
 
 Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, documentación base y planificación del proyecto
 
-#### Temas tratados:
+### Temas tratados:
 
 - Presentación del Sprint 0: Revisión de objetivos y entregables esperados
 - Análisis de User Stories: US00, US01, US02 y su desglose en tareas
@@ -16,7 +14,7 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 - Establecimiento de fechas: Calendarización de reuniones y entregables
 - Definición del flujo de la aplicación para el armado de diagramas
 
-#### Acuerdos:
+### Acuerdos:
 
 ✅ US01-TK01: Crear repositorio GitHub (María Elena) - Para el 19/08
 
@@ -40,7 +38,7 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 
 📝 US00-TK11: Wiki del proyecto (Todo el equipo) - Para el 23/08
 
-#### Compromisos:
+### Compromisos:
 
 - Comunicación diaria por WhatsApp a las 20:00 hs.
 - Reunión de revisión el viernes 22/08 a las 18:00 hs.
@@ -48,9 +46,9 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 - Todos deben actualizar sus tareas en el tablero Kanban de GitHub.
 - Llegar a la reunión de revisión con el estado de las tareas al día.
 
-### 📞 Daily Standups - Seguimiento por WhatsApp
+## 📞 Daily Standups - Seguimiento por WhatsApp y Meet
 
-#### Martes 19/08/2025 (20:00 hs)
+### 🎯 Sprint Daily Standup Martes 19/08/2025 (20:00 hs)
 
 - María Elena (SM): ✅ TK01, TK02, TK09 completados. Repositorio creado: https://github.com/ISPC-WEB-2025/ClinicFlow
 - Tomás: ✅ TK05 - Diagrama ER avanzado en 80%
@@ -59,7 +57,7 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 - Miguel: 🔄 Revisando documentación para TK06
 - Virginia: ✅ TK08 - README iniciado con estructura base
 
-### Miércoles 20/08/2025 (20:00 hs)
+### 🎯 Sprint Daily Standup Miércoles 20/08/2025 (20:00 hs)
 
 - Tomás: ✅ TK05 - Diagrama ER completado y compartido
 - Brenda: ✅ TK04 - Sección requisitos funcionales documentada
@@ -87,4 +85,106 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 
 -Descripción: Debido a los requerimientos y orientaciones de los docentes de Programación I y Programación Web, se procede a editar el README, IEEE830 Y WIKI, para aclarar que el proyecto se tratará de desarrollar una web comercial para ClinicFlow y ya no ClinicFlow como app.
 
+## 🔍 Sprint Review (06/09/2025)
+### Demostración de requerimientos completados:
+✅ Documentación IEEE 830 completada - Se elaboró el documento de especificación de requisitos con todas las secciones requeridas
 
+✅ Repositorio GitHub configurado - Creación de la organización ISPC-WEB-2025 con repositorio ClinicFlow
+
+✅ Estructura de ramas establecida - Se definió workflow con ramas main, develop y feature/
+
+✅ Diagramas técnicos creados - DER conceptual y lógico, diagrama de clases para el e-commerce
+
+✅ Wiki inicial configurada - Estructura básica de documentación del proyecto
+
+✅ Planificación del proyecto - Definición de user stories y backlog inicial
+
+## 📊 Sprint Retrospective (09/09/2025)
+### ¿Qué salió bien?
+- Colaboración efectiva en la elaboración de documentación técnica
+- Cumplimiento de plazos para la mayoría de los entregables
+- Comunicación constante mediante reuniones diarias virtuales
+- Distribución equilibrada de tareas según habilidades del equipo
+- Calidad de documentación IEEE 830 cumpliendo con el estándar
+### ¿Qué podemos mejorar?
+- Configuración de permisos en GitHub - Los miembros deben ser visibles públicamente
+- Coherencia conceptual - Unificar terminología entre suscripciones y productos en diagramas
+- Definición de ramas - Establecer una única rama de desarrollo colaborativo (develop)
+- Política de commits - Evitar commits directamente en develop, usar feature branches
+- Validación temprana - Revisar diagramas segun avance del proyecto
+---
+
+# 📋 Sprint 1: Desarrollo Inicial (02/09/25 - 16/09/25)
+## 🎯 Sprint Planning - 03/09/2025 (21:00 hs - Google Meet)
+### Objetivo del Sprint 1
+Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y 3 páginas navegables. Implementar el sistema de registro, login y gestión de usuarios en el backend con Python y MySQL, ejecutable por consola.
+
+### Participantes y aportes:
+**Maria Elena (Scrum Master - Frontend):**
+- Presentó el objetivo del sprint y revisó los requerimientos con el equipo
+- Asignó tareas según elección de cada integrante
+- Propuso reuniones diarias a las 9:00 AM para seguimiento
+- Creó el tablero Kanban en GitHub con las user stories del sprint
+**Miguel (Backend):**
+**Tomas (Backend):**
+**Brenda (Frontend):**
+**Aylen (Frontend):**
+**Virginia (Backend):**
+
+
+
+## 📞 Daily Standups - Seguimiento por WhatsApp y Meet
+
+### 🎯 Sprint Daily Standup 04/09/2025 (20:00 hs)
+**Maria Elena (Scrum Master - Frontend):**  
+Revisé que todas las tareas estén creadas en GitHub. Coordiné con frontend los requisitos de diseño.  
+**Miguel (Backend):**  
+**Tomas (Backend):**  
+**Brenda (Frontend):**  
+**Aylen (Frontend):**  
+**Virginia (Backend):**  
+### 🎯 Sprint Daily Standup 05/09/2025 (20:00 hs)
+**Maria Elena (Scrum Master - Frontend):**  
+Revisión de avances con el equipo frontend. Revisión de teoría y selección de diseño  
+**Miguel (Backend):**  
+**Tomas (Backend):**  
+**Brenda (Frontend):**  
+**Aylen (Frontend):**  
+**Virginia (Backend):**  
+### 🎯 Sprint Daily Standup 08/09/2025 (20:00 hs)
+**Maria Elena (Scrum Master - Frontend):**  
+Revisión general de avances. Ya he desarrollado la pagina home y el menu de navegación usando algunos componentes de BSS y siguiendo líneas de diseño (figma)  
+**Miguel (Backend):**  
+**Tomas (Backend):**  
+**Brenda (Frontend):**  
+**Aylen (Frontend):**  
+**Virginia (Backend):**  
+### 🎯 Sprint Daily Standup 10/09/2025 (20:00 hs)
+**Maria Elena (Scrum Master - Frontend):**  
+Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830  
+**Miguel (Backend):**  
+**Tomas (Backend):**  
+**Brenda (Frontend):**  
+**Aylen (Frontend):**  
+**Virginia (Backend):**  
+### 🎯 Sprint Daily Standup 12/09/2025 (20:00 hs)
+**Maria Elena (Scrum Master - Frontend):**  
+Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830, Wiki y Readme.  
+**Miguel (Backend):**  
+**Tomas (Backend):**   
+**Brenda (Frontend):**  
+**Aylen (Frontend):**  
+**Virginia (Backend):**  
+
+
+
+## 🔍 Sprint Review (15/09/2025)
+### Demostración de requerimientos completados:
+
+
+
+## 📊 Sprint Retrospective (--/--/----)
+### ¿Qué salió bien?
+### ¿Qué podemos mejorar?
+
+---
