@@ -32,7 +32,7 @@ Este documento describe cómo instalar y probar el proyecto ClinicFlow en tu ent
 - Git instalado
 
 ## 📁 Estructura del Proyecto
-text
+
 ClinicFlow/  
 ├── front/          # Código del frontend (HTML, CSS, JavaScript)  
 ├── back/           # Código del backend (Python, SQL)  
