@@ -6,6 +6,7 @@ Originalmente pensamos el desarrollo de un Sistema de Gestion de Internaciones p
 ## En esta Wiki iremos dejando registro de: 
 - [Nuestras Ceremonias Scrum](Ceremonias-de-Scrum) 
 - [Documentación](Documentación) 
+- [Diseño UI de la Página (Figma)](https://github.com/ISPC-WEB-2025/ClinicFlow/wiki/Dise%C3%B1o-UI-de-la-P%C3%A1gina-(Figma))
 - [Integrantes del Equipo y Roles](Integrantes-del-Equipo-y-Roles)
  - [Servicio a comercializar](Servicios-a-comercializar)
  - [Video solicitado para el sprint 00](https://github.com/ISPC-WEB-2025/ClinicFlow/wiki/Video-pedido-para-el-sprint-00)
