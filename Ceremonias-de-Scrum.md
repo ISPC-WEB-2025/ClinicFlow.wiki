@@ -127,6 +127,10 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Creó el tablero Kanban en GitHub con las user stories del sprint
 **Miguel (Backend):**
 **Tomas (Backend):**
+- Propuso implementar validaciones adicionales en el registro de usuarios
+- Sugirió el uso de environment variables para las conexiones a BD
+- Se comprometió a desarrollar el módulo de conexión a MySQL
+
 **Brenda (Frontend):**
 **Aylen (Frontend):**
 **Virginia (Backend):**
@@ -140,6 +144,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 Revisé que todas las tareas estén creadas en GitHub. Coordiné con frontend los requisitos de diseño.  
 **Miguel (Backend):**  
 **Tomas (Backend):**  
+- Investigué sobre la conexión Python-MySQL. Preparé el ambiente de desarrollo.
 **Brenda (Frontend):**  
 **Aylen (Frontend):**  
 **Virginia (Backend):**  
@@ -148,6 +153,7 @@ Revisé que todas las tareas estén creadas en GitHub. Coordiné con frontend lo
 Revisión de avances con el equipo frontend. Revisión de teoría y selección de diseño  
 **Miguel (Backend):**  
 **Tomas (Backend):**  
+- Logré establecer conexión básica con MySQL desde Python. Implementé función de prueba.
 **Brenda (Frontend):**  
 **Aylen (Frontend):**  
 **Virginia (Backend):**  
@@ -156,6 +162,7 @@ Revisión de avances con el equipo frontend. Revisión de teoría y selección d
 Revisión general de avances. Ya he desarrollado la pagina home y el menu de navegación usando algunos componentes de BSS y siguiendo líneas de diseño (figma)  
 **Miguel (Backend):**  
 **Tomas (Backend):**  
+- Implementé pool de conexiones para mejor performance. Solucioné issue de timeout.
 **Brenda (Frontend):**  
 **Aylen (Frontend):**  
 **Virginia (Backend):**  
@@ -164,6 +171,7 @@ Revisión general de avances. Ya he desarrollado la pagina home y el menu de nav
 Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830  
 **Miguel (Backend):**  
 **Tomas (Backend):**  
+- Implementé funciones administrativas para listar usuarios. Trabajando en cambio de roles.
 **Brenda (Frontend):**  
 **Aylen (Frontend):**  
 **Virginia (Backend):**  
@@ -172,6 +180,7 @@ Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Tr
 Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830, Wiki y Readme.  
 **Miguel (Backend):**  
 **Tomas (Backend):**   
+- Optimización final del código. Documentación de funciones y módulos.
 **Brenda (Frontend):**  
 **Aylen (Frontend):**  
 **Virginia (Backend):**  
