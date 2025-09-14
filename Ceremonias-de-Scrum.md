@@ -115,17 +115,22 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial del repositorio, 
 ---
 
 # 📋 Sprint 1: Desarrollo Inicial (02/09/25 - 16/09/25)
+
 ## 🎯 Sprint Planning - 03/09/2025 (21:00 hs - Google Meet)
+
 ### Objetivo del Sprint 1
 Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y 3 páginas navegables. Implementar el sistema de registro, login y gestión de usuarios en el backend con Python y MySQL, ejecutable por consola.
 
 ### Participantes y aportes:
+
 **Maria Elena (Scrum Master - Frontend):**
 - Presentó el objetivo del sprint y revisó los requerimientos con el equipo
 - Asignó tareas según elección de cada integrante
 - Propuso reuniones diarias a las 9:00 AM para seguimiento
 - Creó el tablero Kanban en GitHub con las user stories del sprint
+
 **Miguel (Backend):**
+
 **Tomas (Backend):**
 - Propuso implementar validaciones adicionales en el registro de usuarios
 - Sugirió el uso de environment variables para las conexiones a BD
@@ -139,7 +144,6 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Propuso incluir un footer unificado para todas las páginas
 
 **Virginia (Backend):**
-
 
 
 ## 📞 Daily Standups - Seguimiento por WhatsApp y Meet
@@ -163,33 +167,59 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 
 
 **Virginia (Backend):**  
+
 ### 🎯 Sprint Daily Standup 05/09/2025 (20:00 hs)
 **Maria Elena (Scrum Master - Frontend):**  
-Revisión de avances con el equipo frontend. Revisión de teoría y selección de diseño  
+- Revisión de avances con el equipo frontend. 
+- Revisión de teoría y selección de diseño  
+
 **Miguel (Backend):**  
+
 **Tomas (Backend):**  
 - Logré establecer conexión básica con MySQL desde Python. Implementé función de prueba.
+
 **Brenda (Frontend):**  
+
 **Aylen (Frontend):**  
+- Terminé el formulario de contacto con validaciones. 
+- Integré el footer a todas las páginas.
+
 **Virginia (Backend):**  
+
 ### 🎯 Sprint Daily Standup 08/09/2025 (20:00 hs)
+
 **Maria Elena (Scrum Master - Frontend):**  
-Revisión general de avances. Ya he desarrollado la pagina home y el menu de navegación usando algunos componentes de BSS y siguiendo líneas de diseño (figma)  
+- Revisión general de avances. 
+- Ya he desarrollado la pagina home y el menu de navegación usando algunos componentes de BSS y siguiendo líneas de diseño (figma)  
+
 **Miguel (Backend):**  
+
 **Tomas (Backend):**  
 - Implementé pool de conexiones para mejor performance. Solucioné issue de timeout.
+
 **Brenda (Frontend):**  
+
 **Aylen (Frontend):**  
-**Virginia (Backend):**  
+
+**Virginia (Backend):** 
+ 
 ### 🎯 Sprint Daily Standup 10/09/2025 (20:00 hs)
+
 **Maria Elena (Scrum Master - Frontend):**  
 Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830  
+
 **Miguel (Backend):**  
+
 **Tomas (Backend):**  
 - Implementé funciones administrativas para listar usuarios. Trabajando en cambio de roles.
+
 **Brenda (Frontend):**  
+
 **Aylen (Frontend):**  
+
+
 **Virginia (Backend):**  
+
 ### 🎯 Sprint Daily Standup 12/09/2025 (20:00 hs)
 **Maria Elena (Scrum Master - Frontend):**  
 Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830, Wiki y Readme.  
