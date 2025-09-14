@@ -146,12 +146,22 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 
 ### 🎯 Sprint Daily Standup 04/09/2025 (20:00 hs)
 **Maria Elena (Scrum Master - Frontend):**  
-Revisé que todas las tareas estén creadas en GitHub. Coordiné con frontend los requisitos de diseño.  
+- Revisé que todas las tareas estén creadas en GitHub. 
+- Coordiné con frontend los requisitos de diseño.  
+
 **Miguel (Backend):**  
+
 **Tomas (Backend):**  
-- Investigué sobre la conexión Python-MySQL. Preparé el ambiente de desarrollo.
+- Investigué sobre la conexión Python-MySQL. 
+- Preparé el ambiente de desarrollo.
+
 **Brenda (Frontend):**  
+
 **Aylen (Frontend):**  
+- Diseñé el formulario de contacto con validaciones HTML5. 
+- Trabajé en el footer.
+
+
 **Virginia (Backend):**  
 ### 🎯 Sprint Daily Standup 05/09/2025 (20:00 hs)
 **Maria Elena (Scrum Master - Frontend):**  
