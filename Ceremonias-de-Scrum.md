@@ -132,7 +132,12 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Se comprometió a desarrollar el módulo de conexión a MySQL
 
 **Brenda (Frontend):**
+
 **Aylen (Frontend):**
+- Mostró el diseño preliminar del formulario de contacto
+- Preguntó sobre las validaciones necesarias para los campos
+- Propuso incluir un footer unificado para todas las páginas
+
 **Virginia (Backend):**
 
 
