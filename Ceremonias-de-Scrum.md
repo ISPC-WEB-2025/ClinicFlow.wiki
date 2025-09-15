@@ -143,6 +143,9 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Se comprometió a desarrollar el módulo de conexión a MySQL
 
 **Brenda (Frontend):**
+- Presentó avances en el diseño de la galería de planes
+- Propuso usar Bootstrap Cards para mostrar los productos
+- Solicitó claridad en los datos que debe mostrar cada plan
 
 **Aylen (Frontend):**
 - Mostró el diseño preliminar del formulario de contacto
