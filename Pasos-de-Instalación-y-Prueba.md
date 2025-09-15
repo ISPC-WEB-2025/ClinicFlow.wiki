@@ -69,7 +69,7 @@ Acceder a la versión en línea a través de [GitHub Pages](https://ispc-web-202
 
 ### 📋 Requisitos Previos
 
-  * **Python 3.9** o superior
+  * **Python 3.13** o superior
   * **MySQL Server** instalado y ejecutándose
   * **Git** (opcional, para clonar el repositorio)
 
