@@ -132,6 +132,10 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Creó el tablero Kanban en GitHub con las user stories del sprint
 
 **Miguel (Backend):**
+- Sugirió reutilizar el código de autenticación del cuatrimestre anterior
+- Propuso la estructura de módulos Python para el backend
+- Se comprometió a diseñar el diagrama de la base de datos MySQL
+- Asignó tareas específicas para el equipo backend
 
 **Tomas (Backend):**
 - Propuso implementar validaciones adicionales en el registro de usuarios
@@ -159,7 +163,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Revisé que todas las tareas estén creadas en GitHub. 
 - Coordiné con frontend los requisitos de diseño.  
 
-**Miguel (Backend):**  
+**Miguel (Backend):**
+- Comencé con el diseño del diagrama ER para la base de datos. Estoy definiendo las tablas necesarias.
 
 **Tomas (Backend):**  
 - Investigué sobre la conexión Python-MySQL. 
@@ -180,7 +185,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Revisión de avances con el equipo frontend. 
 - Revisión de teoría y selección de diseño  
 
-**Miguel (Backend):**  
+**Miguel (Backend):**
+- Finalicé el diagrama ER. Subí el primer draft del script SQL a GitHub.
 
 **Tomas (Backend):**  
 - Logré establecer conexión básica con MySQL desde Python. Implementé función de prueba.
@@ -199,7 +205,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Revisión general de avances. 
 - Ya he desarrollado la pagina home y el menu de navegación usando algunos componentes de BSS y siguiendo líneas de diseño (figma)  
 
-**Miguel (Backend):**  
+**Miguel (Backend):**
+- Ayudé a Tomas con la optimización de la conexión a la base de datos. 
 
 **Tomas (Backend):**  
 - Implementé pool de conexiones para mejor performance. Solucioné issue de timeout.
@@ -217,9 +224,10 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 ### 🎯 Sprint Daily Standup 10/09/2025 (20:00 hs)
 
 **Maria Elena (Scrum Master - Frontend):**  
-Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830  
+- Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830  
 
-**Miguel (Backend):**  
+**Miguel (Backend):**
+- Desarrollé módulo para gestión de perfiles de usuario. Funciones de edición completas.
 
 **Tomas (Backend):**  
 - Implementé funciones administrativas para listar usuarios. Trabajando en cambio de roles.
@@ -236,9 +244,10 @@ Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Tr
 ### 🎯 Sprint Daily Standup 12/09/2025 (20:00 hs)
 
 **Maria Elena (Scrum Master - Frontend):**  
-Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830, Wiki y Readme.  
+- Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Trabajo sobre IEEE830, Wiki y Readme.  
 
-**Miguel (Backend):**  
+**Miguel (Backend):**
+- Integración final de todos los módulos. Pruebas de funcionalidad completa
 
 **Tomas (Backend):**   
 - Optimización final del código. Documentación de funciones y módulos.
