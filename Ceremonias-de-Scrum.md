@@ -146,6 +146,10 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Propuso incluir un footer unificado para todas las páginas
 
 **Virginia (Backend):**
+- Sugirió implementar logging para tracking de errores
+- Propuso estructura para el manejo de roles de usuario
+- Se comprometió a desarrollar el CRUD de usuarios para admin
+
 
 
 ## 📞 Daily Standups - Seguimiento por WhatsApp y Meet
@@ -169,6 +173,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 
 
 **Virginia (Backend):**  
+-Analicé el código anterior de autenticación para reutilizar lo posible.
 
 ### 🎯 Sprint Daily Standup 05/09/2025 (20:00 hs)
 **Maria Elena (Scrum Master - Frontend):**  
@@ -187,7 +192,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Integré el footer a todas las páginas.
 
 **Virginia (Backend):**  
-
+-Adapté el código de registro de usuarios del proyecto anterior. Funciona con la nueva BD.
 ### 🎯 Sprint Daily Standup 08/09/2025 (20:00 hs)
 
 **Maria Elena (Scrum Master - Frontend):**  
@@ -206,6 +211,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Mejoré estilos.
 
 **Virginia (Backend):** 
+-Implementé el login con verificación de roles. Funciona correctamente.
+
  
 ### 🎯 Sprint Daily Standup 10/09/2025 (20:00 hs)
 
@@ -223,6 +230,8 @@ Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Tr
 - Implementé feedback visual en el formulario de contacto. Validaciones mejoradas.
 
 **Virginia (Backend):**  
+-Desarrollé función para eliminar usuarios (solo admin). Con validaciones de seguridad.
+
 
 ### 🎯 Sprint Daily Standup 12/09/2025 (20:00 hs)
 
@@ -241,7 +250,7 @@ Coordinación entre equipos. Preparamos documentación, revisamos pendientes. Tr
 - Últimos ajustes de estilos.
 
 **Virginia (Backend):** 
-
+-Pruebas de seguridad en funciones administrativas. Verificación de permisos.
 
 ## 🔍 Sprint Review (15/09/2025)
 ### Demostración de requerimientos completados:
