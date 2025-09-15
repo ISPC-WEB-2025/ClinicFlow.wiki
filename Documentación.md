@@ -18,7 +18,8 @@ _Home - Producto - Servicios - Precios - Contacto_
 <img width="827" height="407" alt="image" src="https://github.com/user-attachments/assets/34d0e7d6-e8c9-43f2-8bbe-061ff4f14fd3" />
 
 ## Diagrama DER lógico
-<img width="895" height="752" alt="image" src= src="https://github.com/user-attachments/assets/399114eb-c953-4341-89a8-a6d5c39e18d6" />
+<img width="1360" height="1760" alt="DER-CLINICFLOW" src="https://github.com/user-attachments/assets/d80a4f26-be5f-47fe-a78d-3dbf6c1a54d6" />
+
 
 ## Diagrama de clases
 <img width="1600" height="1114" alt="image" src="https://github.com/user-attachments/assets/ea6eeb12-e905-4abc-86b4-a461085f840e" />
