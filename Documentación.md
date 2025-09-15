@@ -15,7 +15,7 @@ _Home - Producto - Servicios - Precios - Contacto_
 
 # Backend
 ## Diagrama DER conceptual
-<img width="827" height="407" alt="image" src="https://github.com/user-attachments/assets/34d0e7d6-e8c9-43f2-8bbe-061ff4f14fd3" />
+<img width="998" height="237" alt="image" src="https://github.com/user-attachments/assets/7cd4fc9a-a819-4aae-9273-25bd696238e0" />
 
 ## Diagrama DER lógico
 <img width="1360" height="1760" alt="DER-CLINICFLOW" src="https://github.com/user-attachments/assets/d80a4f26-be5f-47fe-a78d-3dbf6c1a54d6" />
