@@ -1,7 +1,10 @@
 # ⚡ Pasos para la instalación y prueba de ClinicFlow
 Este documento describe cómo instalar y probar el proyecto ClinicFlow en tu entorno local.
 
+-----
+
 ## 🛠️ Stack Tecnológico
+
 ### Frontend
 - HTML5: Estructura semántica de la aplicación
 
@@ -31,12 +34,16 @@ Este documento describe cómo instalar y probar el proyecto ClinicFlow en tu ent
 
 - Git instalado
 
+-----
+
 ## 📁 Estructura del Proyecto
 
 ClinicFlow/  
 ├── front/          # Código del frontend (HTML, CSS, JavaScript)  
 ├── back/           # Código del backend (Python, SQL)  
 ├── docs/           # Documentación adicional  
+
+-----
 
 ## 🖥️ Frontend
 - Clonar el repositorio
@@ -56,22 +63,194 @@ Abrir el archivo index.html directamente en tu navegador web
 ### 🔹 Opción Online
 Acceder a la versión en línea a través de [GitHub Pages](https://ispc-web-2025.github.io/ClinicFlow/front/)
 
-## ⚙️ Backend
+-----
+
+## Backend
+
+### 📋 Requisitos Previos
+
+  * **Python 3.9** o superior
+  * **MySQL Server** instalado y ejecutándose
+  * **Git** (opcional, para clonar el repositorio)
+
+-----
+
+### 🚀 Instalación
+
+#### 1\. Crear y Activar Entorno Virtual
+
+Crea un entorno virtual para aislar las dependencias del proyecto.
+
+```bash
+# Crear entorno virtual
+python -m venv venv
+
+# Activar entorno virtual
+# En Windows:
+venv\Scripts\activate
+# En Linux/macOS:
+source venv/bin/activate
+```
+
+#### 2\. Instalar Dependencias
+
+Instala todas las librerías necesarias listadas en `requirements.txt`.
+
+```bash
+pip install -r requirements.txt
+```
+
+-----
+
+### 🗃️ Configuración de Base de Datos
+
+Tienes dos opciones para configurar la base de datos:
+
+#### Opción 1: Configuración Automática (Recomendada)
+
+El sistema creará la configuración y la base de datos de manera automática al ejecutar la aplicación por primera vez.
+
+1.  **Ejecuta la aplicación:**
+
+    ```bash
+    python main.py
+    ```
+
+2.  **Configuración inicial:**
+
+      * Si no existe `config.ini`, el sistema te pedirá los datos de conexión. Puedes usar los valores por defecto presionando **Enter**.
+      * La base de datos se creará automáticamente si no existe.
+      * Se insertará un usuario administrador por defecto.
+
+3.  **Credenciales por defecto:**
+
+      * **Usuario**: `admin`
+      * **Contraseña**: `admin123`
+      * **Rol**: `administrador`
+
+#### Opción 2: Configuración Manual con Scripts SQL
+
+Si prefieres crear la base de datos manualmente:
+
+1.  **Ejecutar scripts SQL en orden:**
+    ```sql
+    -- Primero ejecutar:
+    mysql -u root -p < proyecto_usuarios_db.sql
+
+    -- Luego ejecutar:
+    mysql -u root -p < usuarios.sql
+    ```
+2.  **Crear archivo de configuración:**
+    Crea un archivo `config.ini` en la raíz del proyecto con la siguiente estructura:
+    ```ini
+    [DATABASE]
+    host = localhost
+    database = proyecto_usuarios_db
+    user = root
+    password = tu_contraseña_mysql
+    ```
+3.  **Ejecutar la aplicación:**
+    ```bash
+    python main.py
+    ```
+
+-----
+
+### ⚙️ Configuración Personalizada
+
+#### Editar Configuración de Base de Datos
+
+Puedes modificar los parámetros de conexión editando el archivo `config.ini`:
+
+```ini
+[DATABASE]
+host = localhost          # Cambiar si MySQL está en otro servidor
+database = mi_base_datos  # Nombre de tu base de datos
+user = mi_usuario         # Tu usuario de MySQL
+password = mi_contraseña  # Tu contraseña de MySQL
+```
+
+#### Recrear Configuración
+
+Si necesitas reconfigurar la base de datos, simplemente elimina el archivo `config.ini`, vuelve a ejecutar la aplicación y se te solicitarán los nuevos parámetros.
+
+-----
+
+### 📁 Estructura del Proyecto (backend)
+
+```
+ClinicFlow/
+└── back/
+    ├── db/
+    │   ├── proyecto_usuarios_db.sql
+    │   └── usuarios.sql
+    ├── src/
+    │   ├── __pycache__/
+    │   ├── classes/
+    │   ├── config.ini
+    │   ├── database.py
+    │   └── main.py
+    ├── venv/
+    └── requirements.txt
+```
+
+-----
+
+### 🎯 Próximos Pasos
+
+Una vez completada la instalación, la aplicación estará lista para usar. Puedes iniciar sesión con las credenciales del administrador por defecto para crear nuevos usuarios y gestionar roles y permisos según sea necesario.
+
+-----
 
 ## 🐛 Solución de Problemas
-### Error de conexión a la base de datos
-- Verificar que MySQL esté ejecutándose
 
-- Confirmar las credenciales en el archivo .env
+### Problemas de Conexión a la Base de Datos
 
-- Asegurarse de que la base de datos existe
+Si la aplicación no puede conectarse a MySQL:
 
-### Problemas de versión de Python
-- Verificar la versión instalada: python --version
+  * **Verifica el estado del servicio:** Asegúrate de que **MySQL** esté ejecutándose en tu sistema.
 
-- Asegurarse de tener Python 3.13.2
+  * **Revisa las credenciales:** Confirma que el **usuario** y la **contraseña** en `config.ini` sean correctos y que el usuario tenga los permisos necesarios para acceder y crear la base de datos.
 
-### Issues con el frontend
-- Limpiar la cache del navegador
+  * **Verifica el puerto:** Por defecto, MySQL usa el puerto `3306`. Si estás usando uno diferente, actualiza la línea `host` en `config.ini` para incluirlo:
 
-- Verificar la consola del navegador para errores JavaScript
+    ```ini
+    host = localhost:3307
+    ```
+
+-----
+
+### Problemas con el Entorno o Dependencias
+
+Si la aplicación no se ejecuta o encuentras errores relacionados con módulos de Python:
+
+  * **Verifica la versión de Python:** El proyecto requiere **Python 3.13.2**. Puedes verificar tu versión con el siguiente comando:
+
+    ```bash
+    python --version
+    ```
+
+  * **Reinstala las dependencias:** Si sospechas que hay un problema con las dependencias instaladas, puedes seguir estos pasos para limpiar y reinstalar todo desde cero:
+
+    ```bash
+    # Desactivar el entorno virtual
+    deactivate
+
+    # Eliminar el entorno virtual
+    rm -rf venv  # En Linux/macOS
+    rmdir /s venv  # En Windows
+
+    # Crear e instalar de nuevo
+    python -m venv venv
+    source venv/bin/activate  # o venv\Scripts\activate en Windows
+    pip install -r requirements.txt
+    ```
+
+-----
+
+### Problemas con el Frontend
+
+Si tienes errores visuales o de funcionalidad en el navegador:
+
+  * **Limpia la caché del navegador:** A veces, el navegador carga versiones antiguas de los archivos. Limpiar la caché suele solucionar estos problemas.
+  * **Revisa la consola del navegador:** Presiona **F12** y revisa la consola para ver si hay errores de **JavaScript** que puedan estar impidiendo el correcto funcionamiento del frontend.
