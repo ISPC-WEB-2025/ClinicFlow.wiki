@@ -265,7 +265,31 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 -Pruebas de seguridad en funciones administrativas. Verificación de permisos.
 
 ## 🔍 Sprint Review (15/09/2025)
-### Demostración de requerimientos completados:
+
+Sprint 1: Estructura del Sitio y Contenido del Equipo
+
+### 🧩 Gestión de Proyecto
+✅ Organización del equipo en GitHub – Todos los integrantes se añadieron como miembros públicos y colaboradores activos del repositorio.  
+✅ User Stories documentadas – Se completó y enlazó en la Wiki la plantilla de Historias de Usuario con los requerimientos relevados.  
+✅ Actualización de la Wiki – Se incorporaron las ceremonias Scrum (planning, daily, review y retrospective), novedades del equipo y documentación actualizada con los avances del sprint.  
+✅ Gestión de issues y milestones – Se asignaron tareas en GitHub utilizando issues, milestones y nomenclaturas acordadas.  
+✅ Kanban implementado – Se organizó el flujo de trabajo en el tablero con columnas Product Backlog, To Do, In Process y Finished.  
+✅ Documentación técnica actualizada – Se subieron las versiones revisadas y corregidas del documento IEEE 830, el diagrama de clases, el DER (esquema conceptual) y el modelo relacional (esquema lógico).  
+✅ Flujo de ramas en GitHub – Se realizaron commits en ramas feature/ siguiendo el esquema de ramas (main, develop, feature) y utilizando Pull Requests para la integración.  
+
+### 🎨 Frontend
+✅ Sitio web navegable – Se desarrolló la estructura inicial en HTML semántico con estilos CSS y Bootstrap, incluyendo tres páginas base: Home, Servicios/Productos y Formulario de Contacto.  
+✅ Diseño responsive – Se adaptaron los estilos para garantizar una visualización correcta en dispositivos móviles, tablets y escritorio.  
+
+### ⚙️ Backend
+✅ Módulo de autenticación – Se integró el código base reutilizado, permitiendo registro de nuevos usuarios y login con roles diferenciados (usuario estándar y administrador).  
+✅ Persistencia de datos – Se estableció la conexión a base de datos MySQL para almacenar y recuperar la información de usuarios.  
+✅ Modularización del código – Se organizaron las clases en módulos de Python según la arquitectura definida.  
+✅ Base de datos diseñada – Se completaron los diseños lógico y físico, y se subió el script .sql al repositorio.   
+
+### 🛠️ Próximos pasos
+🔧 Corregir detalles de html semanticos y visuales.
+🔧 Corregir diagrama de clases
 
 
 
