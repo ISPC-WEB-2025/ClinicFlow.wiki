@@ -288,7 +288,7 @@ Sprint 1: Estructura del Sitio y Contenido del Equipo
 ✅ Base de datos diseñada – Se completaron los diseños lógico y físico, y se subió el script .sql al repositorio.   
 
 ### 🛠️ Próximos pasos
-🔧 Corregir detalles de html semanticos y visuales.
+🔧 Corregir detalles de html semanticos y visuales.  
 🔧 Corregir diagrama de clases
 
 
