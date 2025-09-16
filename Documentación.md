@@ -22,5 +22,36 @@ _Home - Producto - Servicios - Precios - Contacto_
 
 
 ## Diagrama de clases
-<img width="1600" height="1114" alt="image" src="https://github.com/user-attachments/assets/ea6eeb12-e905-4abc-86b4-a461085f840e" />
 
+```mermaid
+classDiagram
+    class Usuario {
+        -id_usuario : int
+        -nombre_usuario : str
+        -nombre : str
+        -apellido : str
+        -email : str
+        -contrasena : str
+        -direccion : str
+        -rol : str
+        +__init__(id_usuario, nombre_usuario, ...)
+        +__str__() str
+        +obtener_datos_personales() dict
+        +actualizar_datos(...) bool
+        +_validar_contrasena(contrasena) tuple
+        +registrar_nuevo_usuario(...) Usuario
+        +iniciar_sesion(nombre_usuario, contrasena) Usuario
+    }
+    
+    class Administrador {
+        +visualizar_todos_los_usuarios()
+        +eliminar_usuario_por_id(id_usuario)
+        +cambiar_rol_usuario(id_usuario, nuevo_rol)
+    }
+    
+    class UsuarioEstandar {
+    }
+    
+    Usuario <|-- Administrador
+    Usuario <|-- UsuarioEstandar
+```
