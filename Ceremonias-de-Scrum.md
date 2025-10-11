@@ -343,11 +343,13 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 **Miguel Ángel Flores Meehan (Backend – Base de Datos y Lógica Python)**
 
 
+
+
 **Tomás Nicolás Nieto (Backend – Infraestructura y DevOps)**
 
 
-**Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)**
 
+**Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)**
 
 
 **Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones)**
@@ -356,6 +358,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
 
 **Virginia García (Backend – Gestión de Usuarios y Reportes)** 
+
 
 
 
@@ -380,10 +383,13 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 **Miguel:**
 
 
+
 **Tomás:**
 
 
+
 **Brenda:**
+
 
 
 **Aylén:**
@@ -393,7 +399,6 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Probé envío de formulario con servidor local.
 
 **Virginia:**
-
 
 
 
