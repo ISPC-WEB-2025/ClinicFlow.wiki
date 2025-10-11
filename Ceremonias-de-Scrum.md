@@ -478,13 +478,19 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 ## 🔍 Sprint Review (13/10/2025)
 
 Presentación del Incremento:
+
 - Video demo subido a la Wiki (5 min).
+
 - El equipo mostró las funcionalidades principales:
 
 ✅ Sitio web navegable con Home, Planes y Contacto.
+
 ✅ Registro y login funcional con validaciones.
+
 ✅ CRUD de planes y suscripciones funcional por consola.
+
 ✅ Envío de formularios por correo SMTP.
+
 ✅ Deployment completo en GitHub Pages con documentación actualizada.
 
 ### Logros:
