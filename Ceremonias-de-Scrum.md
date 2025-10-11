@@ -293,8 +293,131 @@ Sprint 1: Estructura del Sitio y Contenido del Equipo
 
 
 
-## 📊 Sprint Retrospective (--/--/----)
+## 📊 Sprint Retrospective (17/09/2025)
 ### ¿Qué salió bien?
+
+* Coordinación fluida entre los equipos frontend y backend.
+* Cumplimiento general de los objetivos definidos en el planning.
+* Primer versión funcional del sitio navegable con estructura base estable.
+* Documentación técnica actualizada y consistente con el IEEE 830.
+* Uso correcto del esquema de ramas y pull requests.
+
+### ¿Qué no salió tan bien?
+
+* Dificultad en la integración de algunos estilos Bootstrap y validaciones.
+* Comunicación diaria irregular en los últimos días del sprint.
+
 ### ¿Qué podemos mejorar?
 
+Mantener las daily meetings con registro breve en la Wiki.
+Mejorar la integración continua antes del merge final.
+Unificar estándares de nombres de commits bajo Conventional Commits.
+
 ---
+
+# 📋  Sprint 2: Contenido Técnico y Finalización (01/10/25 – 13/10/25)
+## 🎯 Sprint Planning – 01/10/2025 (21:00 hs – Google Meet)
+
+### Objetivo:
+Desarrollar completamente el sitio web ClinicFlow E-commerce con frontend navegable, validaciones en formularios, integración backend con base de datos y despliegue en producción.
+
+### Participantes:
+Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, María Elena Ponce, Virginia García
+
+### Temas tratados:
+
+* Revisión de entregables del Sprint 1 y nuevas tareas del Product Backlog.
+* Asignación de US y TK según fortalezas técnicas.
+* Planificación del deployment en GitHub Pages.
+* Establecimiento de fechas de daily y revisión final.
+* Validación del IEEE 830 actualizado y tareas de documentación.
+
+### Acuerdos:
+
+* Daily: 20:00 hs vía Meet.
+* Review: 13/10 (Grabación de video demo).
+* Retrospective: 16/10 en encuentro sincrónico.
+* Commits con formato Conventional Commits y pull requests a develop.
+
+## 📞 Daily Standups (Resumen de seguimiento)
+
+### 03/10:
+
+Elena: validaciones HTML5 y meta tags completadas.
+
+
+
+### 06/10:
+
+* Pruebas de envío SMTP y ajuste de formularios.
+* Inicio de documentación IEEE830 Sprint 2.
+
+### 09/10:
+
+* Ejecución de pruebas Lighthouse (90 % Performance).
+* Configuración de GitHub Actions para deployment automático.
+* Diagramas y modelos relacionales actualizados.
+
+### 11/10:
+
+* Validación del deployment en GitHub Pages.
+* Verificación final de links y favicon.
+* Preparación del video demo para la review.
+
+## 🔍 Sprint Review (13/10/2025)
+
+Presentación del Incremento:
+Video demo subido a la Wiki (5 min).
+El equipo mostró las funcionalidades principales:
+✅ Sitio web navegable con Home, Planes y Contacto.
+✅ Registro y login funcional con validaciones.
+✅ CRUD de planes y suscripciones funcional por consola.
+✅ Envío de formularios por correo SMTP.
+✅ Deployment completo en GitHub Pages con documentación actualizada.
+
+### Logros:
+
+Ejecución exitosa del deployment continuo.
+Actualización de diagramas y IEEE 830 al día.
+Enlace al video: [VIDEO]()
+
+## 📊 Sprint Retrospective (16/10/2025)
+
+### ¿Qué salió bien?
+
+* Cumplimiento de todas las US planificadas.
+* Documentación IEEE 830 completa y actualizada.
+* Despliegue exitoso en GitHub Pages.
+
+### ¿Qué no salió tan bien?
+
+* Algunos conflictos de merge por PR simultáneos.
+* Retrasos en las validaciones finales de formularios.
+* Pequeñas diferencias en criterios de nomenclatura de commits.
+
+
+### ¿Qué mejorar para el próximo proyecto?
+
+* Definir revisores por módulo antes de hacer merge.
+* Centralizar la documentación en un solo responsable por sprint.
+
+## 🧠 Novedades del equipo
+
+* Actualización de perfiles GitHub con foto y habilidades adquiridas.
+* Reestructuración del README con enlaces a documentación y deployment.
+* Incorporación de diagramas actualizados (DER, Clases, Modelo Relacional).
+* Publicación de la planilla de Historias de Usuario actualizada con Épicas y US por Sprint.
+
+## 🔗 Enlaces y Documentación actualizada
+
+🌐 VIDEO DEMO: [DEMO CLINICFLOW]()
+
+📘 IEEE 830 Sprint 2: [Documento](https://docs.google.com/document/d/1G6qgykhMmWbtVqbl4aMeFCjWxJv_-z-K/edit?usp=sharing&ouid=112654481120314703246&rtpof=true&sd=true)
+
+🧩 Planilla de Historias de Usuario: [Google Sheet link](https://docs.google.com/spreadsheets/d/18EPxBt7G_lrsgXSksWANoMvUfd3_l3KW/edit?usp=sharing)
+
+💻 Repositorio GitHub: https://github.com/ISPC-WEB-2025/ClinicFlow
+
+🌐 Deployment: https://ispc-web-2025.github.io/ClinicFlow/front/
+
+🎨 Diseño Figma: [Enlace al prototipo](https://www.figma.com/design/rIV1grozhMdTznZOnscVdk/ecommerce-Clinicflow?node-id=0-1&t=eK2W3EOg9vA2EaO2-1)
