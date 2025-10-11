@@ -332,6 +332,31 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 * Establecimiento de fechas de daily y revisión final.
 * Validación del IEEE 830 actualizado y tareas de documentación.
 
+### Desarrollo:
+** María Elena Ponce (Scrum Master – Frontend) **
+* Presentó los objetivos generales del Sprint 2.
+* Coordinó la revisión del IEEE 830 actualizado.
+* Propuso la estructura de validaciones HTML5 y JS para los formularios.
+* Asumió la responsabilidad de tareas de frontend y documentación (TK01–TK04, TK06–TK09, TK10–TK13).
+
+** Miguel Ángel Flores Meehan (Backend – Base de Datos y Lógica Python) **
+
+
+** Tomás Nicolás Nieto (Backend – Infraestructura y DevOps) **
+
+
+** Brenda Soledad Pogliano (Frontend – SEO y Optimización UI) **
+
+
+
+** Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones) **
+
+
+
+** Virginia García (Backend – Gestión de Usuarios y Reportes) ** 
+
+
+
 ### Acuerdos:
 
 * Daily: 20:00 hs vía Meet.
@@ -342,27 +367,95 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 ## 📞 Daily Standups (Resumen de seguimiento)
 
 ### 03/10:
+🗓️ Daily Standup – 03/10/2025 (20:00 hs – Google Meet)
 
-Elena: validaciones HTML5 y meta tags completadas.
+** María Elena (Scrum Master – Frontend): **
+✅ Validé estructura HTML semántica en Home y secciones informativas.
+🔧 Agregué meta-etiquetas y favicon al sitio.
+📌 Coordiné los pendientes de frontend con Brenda y Aylén.
+
+** Miguel: **
+
+
+** Tomás: **
+
+
+** Brenda: **
+
+
+** Aylén: **
+
+
+** Virginia: **
+
 
 
 
 ### 06/10:
 
-* Pruebas de envío SMTP y ajuste de formularios.
-* Inicio de documentación IEEE830 Sprint 2.
+** María Elena (Scrum Master – Frontend): **
+✅ Terminé validaciones HTML5 en formularios.
+🔧 Avancé con documentación IEEE830 Sprint 2.
+📌 Coordinar video demo con Miguel y Virginia.
+
+** Miguel: **
+
+
+** Tomás: **
+
+
+** Brenda: **
+
+
+** Aylén: **
+
+
+** Virginia: **
+
 
 ### 09/10:
 
-* Ejecución de pruebas Lighthouse (90 % Performance).
-* Configuración de GitHub Actions para deployment automático.
-* Diagramas y modelos relacionales actualizados.
+** María Elena (Scrum Master – Frontend): **
+✅ Actualicé Wiki con enlaces a nuevas tareas y responsables.
+🔧 Coordiné pruebas de compatibilidad móvil.
+📌 Preparar contenido visual para video demo.
+
+** Miguel: **
+
+
+** Tomás: **
+
+
+** Brenda: **
+
+
+** Aylén: **
+
+
+** Virginia: **
+
 
 ### 11/10:
 
-* Validación del deployment en GitHub Pages.
-* Verificación final de links y favicon.
-* Preparación del video demo para la review.
+** María Elena (Scrum Master – Frontend): **
+✅ Coordinación final para review y grabación del video.
+🔧 Verificación de enlaces y favicon en todas las páginas.
+📌 Actualizar documentación general del proyecto.
+
+** Miguel: **
+
+
+** Tomás: **
+
+
+** Brenda: **
+
+
+** Aylén: **
+
+
+** Virginia: **
+
 
 ## 🔍 Sprint Review (13/10/2025)
 
@@ -377,8 +470,8 @@ El equipo mostró las funcionalidades principales:
 
 ### Logros:
 
-Ejecución exitosa del deployment continuo.
-Actualización de diagramas y IEEE 830 al día.
+* Ejecución exitosa del deployment continuo.
+* Actualización de diagramas y IEEE 830 al día.
 Enlace al video: [VIDEO]()
 
 ## 📊 Sprint Retrospective (16/10/2025)
