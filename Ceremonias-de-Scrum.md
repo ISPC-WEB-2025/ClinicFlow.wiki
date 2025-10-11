@@ -221,7 +221,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Mejoré estilos.
 
 **Virginia (Backend):** 
--Implementé el login con verificación de roles. Funciona correctamente.
+- Implementé el login con verificación de roles. Funciona correctamente.
 
  
 ### 🎯 Sprint Daily Standup 10/09/2025 (20:00 hs)
@@ -326,36 +326,36 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 ### Temas tratados:
 
-* Revisión de entregables del Sprint 1 y nuevas tareas del Product Backlog.
-* Asignación de US y TK según fortalezas técnicas.
-* Planificación del deployment en GitHub Pages.
-* Establecimiento de fechas de daily y revisión final.
-* Validación del IEEE 830 actualizado y tareas de documentación.
+- Revisión de entregables del Sprint 1 y nuevas tareas del Product Backlog.
+- Asignación de US y TK según fortalezas técnicas.
+- Planificación del deployment en GitHub Pages.
+- Establecimiento de fechas de daily y revisión final.
+- Validación del IEEE 830 actualizado y tareas de documentación.
 
 ### Desarrollo:
-** María Elena Ponce (Scrum Master – Frontend) **
+**María Elena Ponce (Scrum Master – Frontend)**
 
-* Presentó los objetivos generales del Sprint 2.
-* Coordinó la revisión del IEEE 830 actualizado.
-* Propuso la estructura de validaciones HTML5 y JS para los formularios.
-* Asumió la responsabilidad de tareas de frontend y documentación (TK01–TK04, TK06–TK09, TK10–TK13).
+- Presentó los objetivos generales del Sprint 2.
+- Coordinó la revisión del IEEE 830 actualizado.
+- Propuso la estructura de validaciones HTML5 y JS para los formularios.
+- Asumió la responsabilidad de tareas de frontend y documentación (TK01–TK04, TK06–TK09, TK10–TK13).
 
-** Miguel Ángel Flores Meehan (Backend – Base de Datos y Lógica Python) **
-
-
-** Tomás Nicolás Nieto (Backend – Infraestructura y DevOps) **
+**Miguel Ángel Flores Meehan (Backend – Base de Datos y Lógica Python)**
 
 
-** Brenda Soledad Pogliano (Frontend – SEO y Optimización UI) **
+**Tomás Nicolás Nieto (Backend – Infraestructura y DevOps)**
+
+
+**Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)**
 
 
 
-** Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones) **
+**Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones)**
 
-* Presentó la propuesta de validación avanzada para el formulario de contacto con SMTP.
-* Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
+- Presentó la propuesta de validación avanzada para el formulario de contacto con SMTP.
+- Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
 
-** Virginia García (Backend – Gestión de Usuarios y Reportes) ** 
+**Virginia García (Backend – Gestión de Usuarios y Reportes)** 
 
 
 
@@ -371,115 +371,115 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 ### 03/10:
 🗓️ Daily Standup – 03/10/2025 (20:00 hs – Google Meet)
 
-** María Elena (Scrum Master – Frontend): **
+**María Elena (Scrum Master – Frontend):**
 
-✅ Validé estructura HTML semántica en Home y secciones informativas.
-🔧 Agregué meta-etiquetas y favicon al sitio.
-📌 Coordiné los pendientes de frontend con Brenda y Aylén.
+- ✅ Validé estructura HTML semántica en Home y secciones informativas.
+- 🔧 Agregué meta-etiquetas y favicon al sitio.
+- 📌 Coordiné los pendientes de frontend con Brenda y Aylén.
 
-** Miguel: **
-
-
-** Tomás: **
+**Miguel:**
 
 
-** Brenda: **
+**Tomás:**
 
 
-** Aylén: **
+**Brenda:**
 
-✅ Configuré el formulario de contacto con validaciones HTML5.
-🔧 Empecé a aplicar validaciones por JavaScript y plantillas SMTP.
-📌 Probé envío de formulario con servidor local.
 
-** Virginia: **
+**Aylén:**
+
+- ✅ Configuré el formulario de contacto con validaciones HTML5.
+- 🔧 Empecé a aplicar validaciones por JavaScript y plantillas SMTP.
+- 📌 Probé envío de formulario con servidor local.
+
+**Virginia:**
 
 
 
 
 ### 06/10:
 
-** María Elena (Scrum Master – Frontend): **
+**María Elena (Scrum Master – Frontend):**
 
-✅ Terminé validaciones HTML5 en formularios.
-🔧 Avancé con documentación IEEE830 Sprint 2.
-📌 Coordinar video demo con Miguel y Virginia.
+- ✅ Terminé validaciones HTML5 en formularios.
+- 🔧 Avancé con documentación IEEE830 Sprint 2.
+- 📌 Coordinar video demo con Miguel y Virginia.
 
-** Miguel: **
-
-
-** Tomás: **
+**Miguel:**
 
 
-** Brenda: **
+**Tomás:**
 
 
-** Aylén: **
+**Brenda:**
 
-✅ Formulario de contacto funcional con envío SMTP local.
-🔧 Aplicación de mensajes de error personalizados.
-📌 Revisar integración con backend antes del merge.
 
-** Virginia: **
+**Aylén:**
+
+- ✅ Formulario de contacto funcional con envío SMTP local.
+- 🔧 Aplicación de mensajes de error personalizados.
+- 📌 Revisar integración con backend antes del merge.
+
+**Virginia:**
 
 
 ### 09/10:
 
-** María Elena (Scrum Master – Frontend): **
+**María Elena (Scrum Master – Frontend):**
 
-✅ Actualicé Wiki con enlaces a nuevas tareas y responsables.
-🔧 Coordiné pruebas de compatibilidad móvil.
-📌 Preparar contenido visual para video demo.
+- ✅ Actualicé Wiki con enlaces a nuevas tareas y responsables.
+- 🔧 Coordiné pruebas de compatibilidad móvil.
+- 📌 Preparar contenido visual para video demo.
 
-** Miguel: **
-
-
-** Tomás: **
+**Miguel:**
 
 
-** Brenda: **
+**Tomás:**
 
 
-** Aylén: **
+**Brenda:**
 
-✅ Integré el formulario de contacto con backend.
-🔧 Realicé pruebas de envío real a correo de prueba.
-📌 Documentar configuración SMTP en Wiki.
 
-** Virginia: **
+**Aylén:**
+
+- ✅ Integré el formulario de contacto con backend.
+- 🔧 Realicé pruebas de envío real a correo de prueba.
+- 📌 Documentar configuración SMTP en Wiki.
+
+**Virginia:**
 
 
 ### 11/10:
 
-** María Elena (Scrum Master – Frontend): **
+**María Elena (Scrum Master – Frontend):**
 
-✅ Coordinación final para review y grabación del video.
-🔧 Verificación de enlaces y favicon en todas las páginas.
-📌 Actualizar documentación general del proyecto.
+- ✅ Coordinación final para review y grabación del video.
+- 🔧 Verificación de enlaces y favicon en todas las páginas.
+- 📌 Actualizar documentación general del proyecto.
 
-** Miguel: **
-
-
-** Tomás: **
+**Miguel:**
 
 
-** Brenda: **
+**Tomás:**
 
 
-** Aylén: **
+**Brenda:**
 
-✅ Formulario de contacto 100% operativo.
-🔧 Redacción de documentación de uso para usuarios finales.
-📌 Enviar ejemplos al README.
 
-** Virginia: **
+**Aylén:**
+
+- ✅ Formulario de contacto 100% operativo.
+- 🔧 Redacción de documentación de uso para usuarios finales.
+- 📌 Enviar ejemplos al README.
+
+**Virginia:**
 
 
 ## 🔍 Sprint Review (13/10/2025)
 
 Presentación del Incremento:
-Video demo subido a la Wiki (5 min).
-El equipo mostró las funcionalidades principales:
+- Video demo subido a la Wiki (5 min).
+- El equipo mostró las funcionalidades principales:
 ✅ Sitio web navegable con Home, Planes y Contacto.
 ✅ Registro y login funcional con validaciones.
 ✅ CRUD de planes y suscripciones funcional por consola.
@@ -488,36 +488,37 @@ El equipo mostró las funcionalidades principales:
 
 ### Logros:
 
-* Ejecución exitosa del deployment continuo.
-* Actualización de diagramas y IEEE 830 al día.
+- Ejecución exitosa del deployment continuo.
+- Actualización de diagramas y IEEE 830 al día.
+
 Enlace al video: [VIDEO]()
 
 ## 📊 Sprint Retrospective (16/10/2025)
 
 ### ¿Qué salió bien?
 
-* Cumplimiento de todas las US planificadas.
-* Documentación IEEE 830 completa y actualizada.
-* Despliegue exitoso en GitHub Pages.
+- Cumplimiento de todas las US planificadas.
+- Documentación IEEE 830 completa y actualizada.
+- Despliegue exitoso en GitHub Pages.
 
 ### ¿Qué no salió tan bien?
 
-* Algunos conflictos de merge por PR simultáneos.
-* Retrasos en las validaciones finales de formularios.
-* Pequeñas diferencias en criterios de nomenclatura de commits.
+- Algunos conflictos de merge por PR simultáneos.
+- Retrasos en las validaciones finales de formularios.
+- Pequeñas diferencias en criterios de nomenclatura de commits.
 
 
 ### ¿Qué mejorar para el próximo proyecto?
 
-* Definir revisores por módulo antes de hacer merge.
-* Centralizar la documentación en un solo responsable por sprint.
+- Definir revisores por módulo antes de hacer merge.
+- Centralizar la documentación en un solo responsable por sprint.
 
 ## 🧠 Novedades del equipo
 
-* Actualización de perfiles GitHub con foto y habilidades adquiridas.
-* Reestructuración del README con enlaces a documentación y deployment.
-* Incorporación de diagramas actualizados (DER, Clases, Modelo Relacional).
-* Publicación de la planilla de Historias de Usuario actualizada con Épicas y US por Sprint.
+- Actualización de perfiles GitHub con foto y habilidades adquiridas.
+- Reestructuración del README con enlaces a documentación y deployment.
+- Incorporación de diagramas actualizados (DER, Clases, Modelo Relacional).
+- Publicación de la planilla de Historias de Usuario actualizada con Épicas y US por Sprint.
 
 ## 🔗 Enlaces y Documentación actualizada
 
