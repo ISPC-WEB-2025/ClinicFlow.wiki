@@ -350,8 +350,8 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones) **
-
-
+* Presentó la propuesta de validación avanzada para el formulario de contacto con SMTP.
+* Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
 
 ** Virginia García (Backend – Gestión de Usuarios y Reportes) ** 
 
@@ -384,7 +384,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
-
+✅ Configuré el formulario de contacto con validaciones HTML5.
+🔧 Empecé a aplicar validaciones por JavaScript y plantillas SMTP.
+📌 Probé envío de formulario con servidor local.
 
 ** Virginia: **
 
@@ -408,7 +410,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
-
+✅ Formulario de contacto funcional con envío SMTP local.
+🔧 Aplicación de mensajes de error personalizados.
+📌 Revisar integración con backend antes del merge.
 
 ** Virginia: **
 
@@ -430,7 +434,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
-
+✅ Integré el formulario de contacto con backend.
+🔧 Realicé pruebas de envío real a correo de prueba.
+📌 Documentar configuración SMTP en Wiki.
 
 ** Virginia: **
 
@@ -452,7 +458,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
-
+✅ Formulario de contacto 100% operativo.
+🔧 Redacción de documentación de uso para usuarios finales.
+📌 Enviar ejemplos al README.
 
 ** Virginia: **
 
