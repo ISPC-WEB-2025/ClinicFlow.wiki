@@ -181,7 +181,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 
 
 **Virginia (Backend):**  
--Analicé el código anterior de autenticación para reutilizar lo posible.
+- Analicé el código anterior de autenticación para reutilizar lo posible.
 
 ### 🎯 Sprint Daily Standup 05/09/2025 (20:00 hs)
 **Maria Elena (Scrum Master - Frontend):**  
@@ -201,7 +201,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Integré el footer a todas las páginas.
 
 **Virginia (Backend):**  
--Adapté el código de registro de usuarios del proyecto anterior. Funciona con la nueva BD.
+- Adapté el código de registro de usuarios del proyecto anterior. Funciona con la nueva BD.
 ### 🎯 Sprint Daily Standup 08/09/2025 (20:00 hs)
 
 **Maria Elena (Scrum Master - Frontend):**  
@@ -241,7 +241,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Implementé feedback visual en el formulario de contacto. Validaciones mejoradas.
 
 **Virginia (Backend):**  
--Desarrollé función para eliminar usuarios (solo admin). Con validaciones de seguridad.
+- Desarrollé función para eliminar usuarios (solo admin). Con validaciones de seguridad.
 
 
 ### 🎯 Sprint Daily Standup 12/09/2025 (20:00 hs)
@@ -262,7 +262,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Últimos ajustes de estilos.
 
 **Virginia (Backend):** 
--Pruebas de seguridad en funciones administrativas. Verificación de permisos.
+- Pruebas de seguridad en funciones administrativas. Verificación de permisos.
 
 ## 🔍 Sprint Review (15/09/2025)
 
@@ -480,6 +480,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 Presentación del Incremento:
 - Video demo subido a la Wiki (5 min).
 - El equipo mostró las funcionalidades principales:
+
 ✅ Sitio web navegable con Home, Planes y Contacto.
 ✅ Registro y login funcional con validaciones.
 ✅ CRUD de planes y suscripciones funcional por consola.
