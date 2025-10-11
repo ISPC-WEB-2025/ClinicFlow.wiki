@@ -334,6 +334,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 ### Desarrollo:
 ** María Elena Ponce (Scrum Master – Frontend) **
+
 * Presentó los objetivos generales del Sprint 2.
 * Coordinó la revisión del IEEE 830 actualizado.
 * Propuso la estructura de validaciones HTML5 y JS para los formularios.
@@ -350,6 +351,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones) **
+
 * Presentó la propuesta de validación avanzada para el formulario de contacto con SMTP.
 * Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
 
@@ -370,6 +372,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 🗓️ Daily Standup – 03/10/2025 (20:00 hs – Google Meet)
 
 ** María Elena (Scrum Master – Frontend): **
+
 ✅ Validé estructura HTML semántica en Home y secciones informativas.
 🔧 Agregué meta-etiquetas y favicon al sitio.
 📌 Coordiné los pendientes de frontend con Brenda y Aylén.
@@ -384,6 +387,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
+
 ✅ Configuré el formulario de contacto con validaciones HTML5.
 🔧 Empecé a aplicar validaciones por JavaScript y plantillas SMTP.
 📌 Probé envío de formulario con servidor local.
@@ -396,6 +400,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 ### 06/10:
 
 ** María Elena (Scrum Master – Frontend): **
+
 ✅ Terminé validaciones HTML5 en formularios.
 🔧 Avancé con documentación IEEE830 Sprint 2.
 📌 Coordinar video demo con Miguel y Virginia.
@@ -410,6 +415,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
+
 ✅ Formulario de contacto funcional con envío SMTP local.
 🔧 Aplicación de mensajes de error personalizados.
 📌 Revisar integración con backend antes del merge.
@@ -420,6 +426,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 ### 09/10:
 
 ** María Elena (Scrum Master – Frontend): **
+
 ✅ Actualicé Wiki con enlaces a nuevas tareas y responsables.
 🔧 Coordiné pruebas de compatibilidad móvil.
 📌 Preparar contenido visual para video demo.
@@ -434,6 +441,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
+
 ✅ Integré el formulario de contacto con backend.
 🔧 Realicé pruebas de envío real a correo de prueba.
 📌 Documentar configuración SMTP en Wiki.
@@ -444,6 +452,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 ### 11/10:
 
 ** María Elena (Scrum Master – Frontend): **
+
 ✅ Coordinación final para review y grabación del video.
 🔧 Verificación de enlaces y favicon en todas las páginas.
 📌 Actualizar documentación general del proyecto.
@@ -458,6 +467,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 ** Aylén: **
+
 ✅ Formulario de contacto 100% operativo.
 🔧 Redacción de documentación de uso para usuarios finales.
 📌 Enviar ejemplos al README.
