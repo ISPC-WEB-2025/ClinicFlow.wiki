@@ -480,7 +480,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 **Virginia:**
 
 
-## 🔍 Sprint Review (13/10/2025)
+## 🔍 Sprint Review (12/10/2025)
 
 Presentación del Incremento:
 
@@ -505,7 +505,7 @@ Presentación del Incremento:
 
 Enlace al video: [VIDEO]()
 
-## 📊 Sprint Retrospective (16/10/2025)
+## 📊 Sprint Retrospective (13/10/2025)
 
 ### ¿Qué salió bien?
 
