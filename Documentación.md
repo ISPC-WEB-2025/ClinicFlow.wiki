@@ -14,51 +14,25 @@ _Home - Producto - Servicios - Precios - Contacto_
 
 
 # Backend
-## Diagrama DER conceptual
-<img width="998" height="237" alt="image" src="https://github.com/user-attachments/assets/7cd4fc9a-a819-4aae-9273-25bd696238e0" />
+## Planiicación del E-commerce
+
+Se propone desarrollar un ecommerce de planes de suscripción, con los siguientes módulos incluidos:
+
+🧍‍♀️ Usuarios y roles (Administrador / Cliente)
+💳 Pagos y facturación
+🛒 Carrito de compras (para planes antes de confirmar la suscripción)
+📜 Historial de transacciones
+🎟️ Promociones / descuentos aplicables a planes
+📦 Gestión de planes
+🔄 Suscripciones activas o finalizadas
+
+
+## Diagrama DER conceptual (CHEN)
+<img width="685" height="316" alt="image" src="https://github.com/user-attachments/assets/0e3d464f-9004-40c4-a9bf-5963fa55b6ed" />
 
 ## Diagrama DER lógico
-<img width="1360" height="1760" alt="DER-CLINICFLOW" src="https://github.com/user-attachments/assets/d80a4f26-be5f-47fe-a78d-3dbf6c1a54d6" />
-
+![DER](https://github.com/user-attachments/assets/a7a94766-bfb4-4009-8308-b673803a99f3)
 
 ## Diagrama de clases
+![uml](https://github.com/user-attachments/assets/aecad11e-4106-4a6b-8841-66bae28a2989)
 
-```mermaid
-classDiagram
-    class Usuario {
-        -id_usuario : int
-        -nombre_usuario : str
-        -nombre : str
-        -apellido : str
-        -email : str
-        -contrasena : str
-        -direccion : str
-        -rol : str
-        +__init__(id_usuario, nombre_usuario, ...)
-        +__str__() str
-        +obtener_datos_personales() dict
-        +actualizar_datos(...) bool
-        +_validar_contrasena(contrasena) tuple
-        +registrar_nuevo_usuario(...) Usuario
-        +iniciar_sesion(nombre_usuario, contrasena) Usuario
-    }
-    
-    class Administrador {
-        +visualizar_todos_los_usuarios()
-        +eliminar_usuario_por_id(id_usuario)
-        +cambiar_rol_usuario(id_usuario, nuevo_rol)
-        +crear_plan()
-        +listar_plan()
-        +editar_plan()
-        +eliminar_plan()
-    }
-    
-    class UsuarioEstandar {
-        + obtener_plan_activo()
-        + comprar_plan()
-        + cancelar_plan()
-    }
-    
-    Usuario <|-- Administrador
-    Usuario <|-- UsuarioEstandar
-```
