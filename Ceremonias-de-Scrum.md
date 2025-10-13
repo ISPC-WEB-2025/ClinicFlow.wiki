@@ -396,9 +396,10 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-✅ Diseñé la estructura visual de favicon y meta tags para SEO.
-🔧 Inicio la revisión de performance con Lighthouse.
-💡 Propuse revisar títulos y descripciones para coherencia con IEEE830.
+
+- ✅ Diseñé la estructura visual de favicon y meta tags para SEO.
+- 🔧 Inicio la revisión de performance con Lighthouse.
+- 💡 Propuse revisar títulos y descripciones para coherencia con IEEE830.
 
 **Aylén:**
 
@@ -408,7 +409,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Virginia:**
 - ✅ implementé las tablas usuarioplan y planes
--🔧 Estoy trabajando en el módulo crud_suscripciones.py para las funciones básicas de persistencia (crear, buscar).
+- 🔧 Estoy trabajando en el módulo crud_suscripciones.py para las funciones básicas de persistencia (crear, buscar).
 
 
 ### 06/10:
@@ -426,9 +427,10 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-✅ Ejecución de Lighthouse: 91% Performance, 95% Accessibility.
-🔧 Ajusté etiquetas <alt> y <title> en imágenes y botones.
-📌 Mejorar consistencia en diseño responsive (footer).
+
+- ✅ Ejecución de Lighthouse: 91% Performance, 95% Accessibility.
+- 🔧 Ajusté etiquetas <alt> y <title> en imágenes y botones.
+- 📌 Mejorar consistencia en diseño responsive (footer).
 
 **Aylén:**
 
@@ -437,7 +439,8 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Revisar integración con backend antes del merge.
 
 **Virginia:**
--📌 Integré la clase Plan para que el método estático obtener_todos_los_planes() funcione consultando la base de dato
+
+- 📌 Integré la clase Plan para que el método estático obtener_todos_los_planes() funcione consultando la base de dato
 
 ### 09/10:
 
@@ -454,9 +457,10 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-✅ Optimizaciones SEO finalizadas (meta description, keywords).
-🔧 Corrección de estructura responsive.
-📌 Ejecutar test Lighthouse post-merge.
+
+- ✅ Optimizaciones SEO finalizadas (meta description, keywords).
+- 🔧 Corrección de estructura responsive.
+- 📌 Ejecutar test Lighthouse post-merge.
 
 **Aylén:**
 
@@ -465,7 +469,8 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Documentar configuración SMTP en Wiki.
 
 **Virginia:**
--🔧 Implementé el método de coordinación comprar_plan(id_plan) que gestiona la cancelación de la suscripción anterior y la activación de la nueva.
+
+- 🔧 Implementé el método de coordinación comprar_plan(id_plan) que gestiona la cancelación de la suscripción anterior y la activación de la nueva.
 
 ### 11/10:
 
@@ -482,9 +487,10 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-✅ Pruebas finales de accesibilidad.
-🔧 Ajuste de tipografías y paleta de color según Figma.
-📌 Entregar assets finales de diseño.
+
+- ✅ Pruebas finales de accesibilidad.
+- 🔧 Ajuste de tipografías y paleta de color según Figma.
+- 📌 Entregar assets finales de diseño.
 
 **Aylén:**
 
@@ -493,8 +499,11 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Enviar ejemplos al README.
 
 **Virginia:**
--✅ Finalicé los métodos de reporte administrativo: visualizar_todos_los_usuarios() y mostrar_tabla_suscripciones().
--🔧 Actualicé main.py para incluir el nuevo menú de Gestión de Planes y la función auxiliar ejecutar_gestion_plan()
+
+- ✅ Finalicé los métodos de reporte administrativo: visualizar_todos_los_usuarios() y mostrar_tabla_suscripciones().
+- 🔧 Actualicé main.py para incluir el nuevo menú de Gestión de Planes y la función auxiliar ejecutar_gestion_plan()
+
+
 ## 🔍 Sprint Review (12/10/2025)
 
 Presentación del Incremento:
