@@ -358,8 +358,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
 
 **Virginia García (Backend – Gestión de Usuarios y Reportes)** 
-
-
+ -Se enfocó en la Gestión de Planes y Suscripciones, creando el CRUD de Suscripciones y los métodos de coordinación en la clase Usuario (obtener_plan_activo(), comprar_plan(), cancelar_plan()) para un flujo de servicios completo. Asumió la tarea de diseñar los métodos de reporte (como visualizar_todos_los_usuarios()). (US01, US03, US04, US05)
 
 
 ### Acuerdos:
@@ -399,7 +398,8 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Probé envío de formulario con servidor local.
 
 **Virginia:**
-
+- ✅ implementé las tablas usuarioplan y planes
+-🔧 Estoy trabajando en el módulo crud_suscripciones.py para las funciones básicas de persistencia (crear, buscar).
 
 
 ### 06/10:
@@ -426,7 +426,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Revisar integración con backend antes del merge.
 
 **Virginia:**
-
+-📌 Integré la clase Plan para que el método estático obtener_todos_los_planes() funcione consultando la base de dato
 
 ### 09/10:
 
@@ -452,7 +452,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Documentar configuración SMTP en Wiki.
 
 **Virginia:**
-
+-🔧 Implementé el método de coordinación comprar_plan(id_plan) que gestiona la cancelación de la suscripción anterior y la activación de la nueva.
 
 ### 11/10:
 
@@ -479,7 +479,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Virginia:**
 
-
+-🔧 Actualicé main.py para incluir el nuevo menú de Gestión de Planes y la función auxiliar ejecutar_gestion_plan()
 ## 🔍 Sprint Review (12/10/2025)
 
 Presentación del Incremento:
