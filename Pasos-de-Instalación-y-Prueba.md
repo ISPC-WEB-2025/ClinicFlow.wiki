@@ -61,7 +61,50 @@ cd front
 Abrir el archivo index.html directamente en tu navegador web
 
 ### 🔹 Opción Online
-Acceder a la versión en línea a través de [GitHub Pages](https://ispc-web-2025.github.io/ClinicFlow/front/)
+Acceder a la versión en línea a través de **[GitHub Pages](https://ispc-web-2025.github.io/ClinicFlow/front/)**
+
+### Credenciales 
+### 🔹 Opción Hardcodeada
+			"id": "user_admin_001",
+			"nombre": "Admin",
+			"apellido": "ClinicFlow",
+			"email": "admin@clinicflow.com",
+			"password": "Admin123*",
+			"telefono": "+54 9 351 123 4567",
+			"dni": "32.456.789",
+			"fechaRegistro": "2024-01-15T10:30:00.000Z",
+			"activo": true,
+			"rol": "Administrador"
+		
+		
+			"id": "user_test_002",
+			"nombre": "Usuario",
+			"apellido": "Prueba",
+			"email": "usuario@test.com",
+			"password": "Test123*",
+			"telefono": "",
+			"dni": "",
+			"fechaRegistro": "2024-02-20T14:45:00.000Z",
+			"activo": true,
+			"rol": "Usuario"
+
+			"id": "user_demo_003",
+			"nombre": "Demo",
+			"apellido": "Demostración",
+			"email": "demo@clinicflow.com",
+			"password": "Demo2025*",
+			"telefono": "+54 9 351 999 8877",
+			"dni": "28.765.432",
+			"fechaRegistro": "2024-03-10T09:15:00.000Z",
+			"activo": true,
+			"rol": "Usuario"
+
+
+### 🔹 Opción Registro Local
+Debes registrar un usuario y loguear con el correo y la contraseña elegidos (Se guardan en localstorage)
+
+
+
 
 -----
 
