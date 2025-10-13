@@ -174,6 +174,7 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 - Preparé el ambiente de desarrollo.
 
 **Brenda (Frontend):**  
+- Avancé con el maquetado de la galería de planes usando Bootstrap grid.
 
 **Aylen (Frontend):**  
 - Diseñé el formulario de contacto con validaciones HTML5. 
@@ -194,7 +195,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 **Tomas (Backend):**  
 - Logré establecer conexión básica con MySQL desde Python. Implementé función de prueba.
 
-**Brenda (Frontend):**  
+**Brenda (Frontend):**
+- Completé la galería de planes responsive. Adherí imágenes reales de los planes.
 
 **Aylen (Frontend):**  
 - Terminé el formulario de contacto con validaciones. 
@@ -214,7 +216,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 **Tomas (Backend):**  
 - Implementé pool de conexiones para mejor performance. Solucioné issue de timeout.
 
-**Brenda (Frontend):**  
+**Brenda (Frontend):**
+- Integré la galería de planes con la página principal. Funciona responsive.
 
 **Aylén (Frontend):**  
 - Corregí issues de compatibilidad mobile en el formulario. 
@@ -235,7 +238,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 **Tomas (Backend):**  
 - Implementé funciones administrativas para listar usuarios. Trabajando en cambio de roles.
 
-**Brenda (Frontend):**  
+**Brenda (Frontend):**
+- Agregué interacciones JavaScript a la galería. Mejoré la experiencia de usuario.
 
 **Aylen (Frontend):**  
 - Implementé feedback visual en el formulario de contacto. Validaciones mejoradas.
@@ -255,7 +259,8 @@ Desarrollar la estructura base del frontend con HTML semántico, CSS/Bootstrap y
 **Tomas (Backend):**   
 - Optimización final del código. Documentación de funciones y módulos.
 
-**Brenda (Frontend):**  
+**Brenda (Frontend):**
+- Pruebas de responsive design en diferentes dispositivos. Corrección de últimos detalles.
 
 **Aylén (Frontend):**  
 - Verificación de accesibilidad en formularios. 
@@ -351,6 +356,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)**
 
+- Propuso la estrategia de identidad visual y optimización SEO (meta-tags, favicon, Lighthouse).
+- Coordinó la revisión de Responsive Design en todas las vistas.
+- Encargada de TK21–TK25 y apoyo en la documentación visual.
 
 **Aylén Carolina Bartolino Luna (Frontend – Formularios y Validaciones)**
 
@@ -388,8 +396,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-
-
+✅ Diseñé la estructura visual de favicon y meta tags para SEO.
+🔧 Inicio la revisión de performance con Lighthouse.
+💡 Propuse revisar títulos y descripciones para coherencia con IEEE830.
 
 **Aylén:**
 
@@ -417,7 +426,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-
+✅ Ejecución de Lighthouse: 91% Performance, 95% Accessibility.
+🔧 Ajusté etiquetas <alt> y <title> en imágenes y botones.
+📌 Mejorar consistencia en diseño responsive (footer).
 
 **Aylén:**
 
@@ -434,7 +445,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 - ✅ Actualicé Wiki con enlaces a nuevas tareas y responsables.
 - 🔧 Coordiné pruebas de compatibilidad móvil.
-- 📌 Preparar contenido visual para video demo.
+- 📌 Preparé contenido visual para video demo.
 
 **Miguel:**
 
@@ -443,7 +454,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-
+✅ Optimizaciones SEO finalizadas (meta description, keywords).
+🔧 Corrección de estructura responsive.
+📌 Ejecutar test Lighthouse post-merge.
 
 **Aylén:**
 
@@ -469,7 +482,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Brenda:**
-
+✅ Pruebas finales de accesibilidad.
+🔧 Ajuste de tipografías y paleta de color según Figma.
+📌 Entregar assets finales de diseño.
 
 **Aylén:**
 
