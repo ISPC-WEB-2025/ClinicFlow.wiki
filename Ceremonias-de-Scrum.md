@@ -478,7 +478,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Enviar ejemplos al README.
 
 **Virginia:**
-
+-✅ Finalicé los métodos de reporte administrativo: visualizar_todos_los_usuarios() y mostrar_tabla_suscripciones().
 -🔧 Actualicé main.py para incluir el nuevo menú de Gestión de Planes y la función auxiliar ejecutar_gestion_plan()
 ## 🔍 Sprint Review (12/10/2025)
 
