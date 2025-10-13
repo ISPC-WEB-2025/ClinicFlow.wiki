@@ -47,9 +47,16 @@ classDiagram
         +visualizar_todos_los_usuarios()
         +eliminar_usuario_por_id(id_usuario)
         +cambiar_rol_usuario(id_usuario, nuevo_rol)
+        +crear_plan()
+        +listar_plan()
+        +editar_plan()
+        +eliminar_plan()
     }
     
     class UsuarioEstandar {
+        + obtener_plan_activo()
+        + comprar_plan()
+        + cancelar_plan()
     }
     
     Usuario <|-- Administrador
