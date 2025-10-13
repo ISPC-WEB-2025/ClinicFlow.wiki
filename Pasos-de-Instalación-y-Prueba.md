@@ -104,6 +104,10 @@ Acceder a la versión en línea a través de **[GitHub Pages](https://ispc-web-2
 Debes registrar un usuario y loguear con el correo y la contraseña elegidos (Se guardan en localstorage)
 
 
+### Servicio de envio de consultas
+* Mail a donde llegan los mensajes del form de contacto: clinicflow.ispc@gmail.com (contraseña> ispc1234)
+* Servicio SMTP usado para el envío de mails: web3forms > https://web3forms.com/
+* Public Access Key de web3form > 769bdd25-3a34-409f-a791-34ae6d13e0d3
 
 
 -----
