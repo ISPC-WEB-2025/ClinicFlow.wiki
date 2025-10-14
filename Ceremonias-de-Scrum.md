@@ -347,7 +347,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Miguel Ángel Flores Meehan (Backend – Base de Datos y Lógica Python)**
 
-
+- Expuso sobre la ampliación del módulo CRUD para productos y suscripciones.
+- Propuso implementar funciones JOIN y exportación CSV/PDF.
+- Se encargará de actualizar diagramas y ejecutar pruebas de integración (US12, US20, US21, US00).
 
 
 **Tomás Nicolás Nieto (Backend – Infraestructura y DevOps)**
