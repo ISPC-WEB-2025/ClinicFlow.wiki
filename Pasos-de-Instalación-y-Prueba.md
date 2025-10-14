@@ -249,13 +249,13 @@ ClinicFlow/
 
 -----
 
-## 🆕 Nuevas Funcionalidades (Sprint 2)
+### 🆕 Nuevas Funcionalidades (Sprint 2)
 
-### Sistema de Planes y Suscripciones
+#### Sistema de Planes y Suscripciones
 
 El sistema ahora incluye gestión completa de planes de servicio y suscripciones:
 
-#### Planes Predefinidos
+##### Planes Predefinidos
 
 El sistema incluye 4 planes de servicio:
 
@@ -266,13 +266,13 @@ El sistema incluye 4 planes de servicio:
 | 3 | Premium | $750.000 | Facturación Anual |
 | 4 | Personalizado | $49.99 | A medida |
 
-#### Reglas de Negocio
+##### Reglas de Negocio
 
 - Un usuario solo puede tener **una suscripción activa** a la vez
 - Al cambiar de plan, la suscripción anterior se marca como "Cancelado"
 - Se mantiene el historial de suscripciones canceladas
 
-#### Funcionalidades para Administrador
+##### Funcionalidades para Administrador
 
 Nuevas opciones en el menú de administrador:
 
@@ -291,7 +291,7 @@ Nuevas opciones en el menú de administrador:
 - **Visualizar tabla de Suscripciones** (opción 3):
   Vista completa con información de usuario, plan, fecha y estado
 
-#### Funcionalidades para Usuario Estándar
+##### Funcionalidades para Usuario Estándar
 
 Nueva opción en el menú de usuario estándar:
 
@@ -303,9 +303,9 @@ Nueva opción en el menú de usuario estándar:
 
 ---
 
-## 🗄️ Nueva Estructura de Base de Datos
+### 🗄️ Nueva Estructura de Base de Datos
 
-### Tabla: `Planes`
+#### Tabla: `Planes`
 
 ```sql
 CREATE TABLE Planes (
@@ -316,7 +316,7 @@ CREATE TABLE Planes (
 );
 ```
 
-### Tabla: `Suscripciones`
+#### Tabla: `Suscripciones`
 
 ```sql
 CREATE TABLE Suscripciones (
@@ -332,7 +332,7 @@ CREATE TABLE Suscripciones (
 
 ---
 
-## 📊 Cargar Datos de Prueba
+### 📊 Cargar Datos de Prueba
 
 Desde el menú principal (opción 3), puedes cargar datos de prueba que incluyen:
 
