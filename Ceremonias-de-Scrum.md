@@ -354,6 +354,20 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Tomás Nicolás Nieto (Backend – Infraestructura y DevOps)**
 
+- Describió la estructura de tablas SQL para suscripciones y reportes.
+
+- Sugirió el uso de GitHub Actions para deployment continuo.
+
+Quedó a cargo de la implementación del modelo relacional y pruebas de despliegue (US20 TK34–TK37, US00 TK47).
+
+Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)
+
+Propuso la estrategia de identidad visual y optimización SEO (meta-tags, favicon, Lighthouse).
+
+Coordinó la revisión de Responsive Design en todas las vistas.
+
+Encargada de TK21–TK25 y apoyo en la documentación visual.
+
 
 
 **Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)**
@@ -395,6 +409,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Tomás:**
 
+- ✅ Creé la tabla de suscripciones en MySQL con relaciones hacia usuarios y planes.
+- 🔧 Inicié la configuración de GitHub Actions para CI/CD.
+- 📌 Próximo paso: probar workflow en repositorio develop.
 
 
 **Brenda:**
@@ -427,6 +444,10 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Tomás:**
 
+- ✅ Automatización de despliegue mediante GitHub Actions (test superado).
+- 🔧 Corrijo rutas relativas para GitHub Pages.
+- 📌 Implementar validación final en main.
+
 
 **Brenda:**
 
@@ -457,6 +478,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Tomás:**
 
+- ✅ Probé despliegue en GitHub Pages (correcto en desktop y móvil).
+- 🔧 Validación final de modelo relacional.
+- 📌 Configurar README con URL de producción
 
 **Brenda:**
 
@@ -486,6 +510,10 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 
 **Tomás:**
+
+- ✅ Validación del deployment público en GitHub Pages.
+- 🔧 Corrijo pequeños bugs en rutas y permisos.
+- 📌 Generar script final de base de datos para entrega.
 
 
 **Brenda:**
