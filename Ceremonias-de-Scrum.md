@@ -527,7 +527,7 @@ Presentación del Incremento:
 - Ejecución exitosa del deployment continuo.
 - Actualización de diagramas y IEEE 830 al día.
 
-Enlace al video: [VIDEO]()
+Enlace al video: [VIDEO](https://www.youtube.com/watch?v=GkrYi0j1r7M)
 
 ## 📊 Sprint Retrospective (13/10/2025)
 
@@ -558,7 +558,7 @@ Enlace al video: [VIDEO]()
 
 ## 🔗 Enlaces y Documentación actualizada
 
-🌐 VIDEO DEMO: [DEMO CLINICFLOW]()
+🌐 VIDEO DEMO: [DEMO CLINICFLOW](https://www.youtube.com/watch?v=GkrYi0j1r7M)
 
 📘 IEEE 830 Sprint 2: [Documento](https://docs.google.com/document/d/1G6qgykhMmWbtVqbl4aMeFCjWxJv_-z-K/edit?usp=sharing&ouid=112654481120314703246&rtpof=true&sd=true)
 
