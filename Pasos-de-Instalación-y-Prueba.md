@@ -217,6 +217,8 @@ user = mi_usuario         # Tu usuario de MySQL
 password = mi_contraseña  # Tu contraseña de MySQL
 ```
 
+
+
 #### Recrear Configuración
 
 Si necesitas reconfigurar la base de datos, simplemente elimina el archivo `config.ini`, vuelve a ejecutar la aplicación y se te solicitarán los nuevos parámetros.
@@ -232,20 +234,126 @@ ClinicFlow/
     │   ├── proyecto_usuarios_db.sql
     │   └── usuarios.sql
     ├── src/
-    │   ├── __pycache__/
     │   ├── classes/
-    │   ├── config.ini
-    │   ├── database.py
-    │   └── main.py
+    │   │   ├── usuario.py           # Clases Usuario, Administrador, UsuarioEstandar
+    │   │   └── plan.py              # Clase Plan
+    │   ├── crud_usuarios.py         # Operaciones CRUD de usuarios
+    │   ├── crud_planes.py           # Operaciones CRUD de planes
+    │   ├── crud_suscripciones.py    # Operaciones CRUD de suscripciones
+    │   ├── config.ini               # Configuración de BD (auto-generado)
+    │   ├── database.py              # Conexión y gestión de BD
+    │   └── main.py                  # Punto de entrada
     ├── venv/
     └── requirements.txt
 ```
 
 -----
 
-### 🎯 Próximos Pasos
+## 🆕 Nuevas Funcionalidades (Sprint 2)
 
-Una vez completada la instalación, la aplicación estará lista para usar. Puedes iniciar sesión con las credenciales del administrador por defecto para crear nuevos usuarios y gestionar roles y permisos según sea necesario.
+### Sistema de Planes y Suscripciones
+
+El sistema ahora incluye gestión completa de planes de servicio y suscripciones:
+
+#### Planes Predefinidos
+
+El sistema incluye 4 planes de servicio:
+
+| ID | Nombre | Precio | Descripción |
+|----|--------|--------|-------------|
+| 1 | Básico | $250.000 | Facturación Anual |
+| 2 | Estándar | $500.000 | Facturación Anual |
+| 3 | Premium | $750.000 | Facturación Anual |
+| 4 | Personalizado | $49.99 | A medida |
+
+#### Reglas de Negocio
+
+- Un usuario solo puede tener **una suscripción activa** a la vez
+- Al cambiar de plan, la suscripción anterior se marca como "Cancelado"
+- Se mantiene el historial de suscripciones canceladas
+
+#### Funcionalidades para Administrador
+
+Nuevas opciones en el menú de administrador:
+
+- **Gestión de Planes** (opción 7):
+  - Crear nuevos planes
+  - Listar todos los planes
+  - Editar planes existentes
+  - Eliminar planes (con validación de dependencias)
+
+- **Gestión de Suscripciones** (opción 8):
+  - Crear suscripción para un usuario
+  - Listar todas las suscripciones
+  - Cambiar plan de un usuario
+  - Cancelar plan de un usuario
+
+- **Visualizar tabla de Suscripciones** (opción 3):
+  Vista completa con información de usuario, plan, fecha y estado
+
+#### Funcionalidades para Usuario Estándar
+
+Nueva opción en el menú de usuario estándar:
+
+- **Gestionar mi Plan de Servicio** (opción 2):
+  - Ver plan actual
+  - Contratar un nuevo plan
+  - Cambiar/Mejorar plan existente
+  - Cancelar plan actual
+
+---
+
+## 🗄️ Nueva Estructura de Base de Datos
+
+### Tabla: `Planes`
+
+```sql
+CREATE TABLE Planes (
+    id_plan INT PRIMARY KEY,
+    nombre_plan VARCHAR(100) NOT NULL UNIQUE,
+    precio DECIMAL(10, 2) NOT NULL,
+    descripcion VARCHAR(255)
+);
+```
+
+### Tabla: `Suscripciones`
+
+```sql
+CREATE TABLE Suscripciones (
+    id_suscripcion INT AUTO_INCREMENT PRIMARY KEY,
+    id_usuario INT NOT NULL,
+    id_plan INT NOT NULL,
+    fecha_inicio DATE NOT NULL,
+    estado VARCHAR(50) NOT NULL, -- 'Activo' o 'Cancelado'
+    FOREIGN KEY (id_usuario) REFERENCES usuario(idUsuario),
+    FOREIGN KEY (id_plan) REFERENCES Planes(id_plan)
+);
+```
+
+---
+
+## 📊 Cargar Datos de Prueba
+
+Desde el menú principal (opción 3), puedes cargar datos de prueba que incluyen:
+
+- **10 usuarios estándar** (usuario1 a usuario10)
+- **10 suscripciones** con diferentes planes y estados
+- **Contraseña para todos los usuarios de prueba**: `pass123`
+
+**Distribución de suscripciones de prueba:**
+
+- usuario1, usuario4: Plan Básico (Activo)
+- usuario2, usuario9: Plan Estándar (Activo)
+- usuario3, usuario7: Plan Premium (Activo)
+- usuario6, usuario10: Plan Personalizado (Activo)
+- usuario5: Plan Estándar (Cancelado)
+- usuario8: Plan Básico (Cancelado)
+
+---
+
+## 🎯 Próximos Pasos
+
+Una vez completada la instalación, la aplicación estará lista para usar. Puedes iniciar sesión con las credenciales del administrador por defecto para crear nuevos usuarios, gestionar roles y permisos, y administrar planes y suscripciones según sea necesario.
 
 -----
 
