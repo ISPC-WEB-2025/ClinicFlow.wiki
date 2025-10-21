@@ -358,17 +358,7 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 - Sugirió el uso de GitHub Actions para deployment continuo.
 
-Quedó a cargo de la implementación del modelo relacional y pruebas de despliegue (US20 TK34–TK37, US00 TK47).
-
-Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)
-
-Propuso la estrategia de identidad visual y optimización SEO (meta-tags, favicon, Lighthouse).
-
-Coordinó la revisión de Responsive Design en todas las vistas.
-
-Encargada de TK21–TK25 y apoyo en la documentación visual.
-
-
+- Quedó a cargo de la implementación del modelo relacional y pruebas de despliegue (US20 TK34–TK37, US00 TK47).
 
 **Brenda Soledad Pogliano (Frontend – SEO y Optimización UI)**
 
