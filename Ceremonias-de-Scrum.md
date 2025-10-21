@@ -396,7 +396,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Coordiné los pendientes de frontend con Brenda y Aylén.
 
 **Miguel:**
-
+✅ Finalicé el script SQL de productos y suscripciones.
+🔧 Comencé la función CRUD (alta y listado) de productos por consola.
+⚠️ Revisar estructura de claves foráneas con Tomás.
 
 
 **Tomás:**
@@ -432,7 +434,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - 📌 Coordinar video demo con Miguel y Virginia.
 
 **Miguel:**
-
+✅ CRUD completo de productos y suscripciones en consola.
+🔧 Implementé exportación CSV.
+📌 Sigo con pruebas JOIN para reportes combinados.
 
 **Tomás:**
 
@@ -467,6 +471,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Miguel:**
 
+✅ Revisión final de clases Python y consultas SQL.
+🔧 Comenzó actualización del DER con nuevas entidades.
+📌 Subir diagramas actualizados a la Wiki.
 
 **Tomás:**
 
@@ -500,13 +507,15 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 
 **Miguel:**
 
+✅ Revisión del modelo relacional actualizado.
+🔧 Integración del módulo de reportes en menú principal.
+📌 Subir versión final del IEEE830 al repositorio.
 
 **Tomás:**
 
 - ✅ Validación del deployment público en GitHub Pages.
 - 🔧 Corrijo pequeños bugs en rutas y permisos.
 - 📌 Generar script final de base de datos para entrega.
-
 
 **Brenda:**
 
