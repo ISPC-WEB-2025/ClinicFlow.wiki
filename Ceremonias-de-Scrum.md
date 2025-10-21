@@ -372,7 +372,9 @@ Miguel Ángel Flores Meehan, Tomás Nicolás Nieto, Brenda Soledad Pogliano, Ayl
 - Se ofreció para implementar y testear el envío de correos y mensajes de confirmación (US02 TK03–TK05, US18 TK26–TK29).
 
 **Virginia García (Backend – Gestión de Usuarios y Reportes)** 
- -Se enfocó en la Gestión de Planes y Suscripciones, creando el CRUD de Suscripciones y los métodos de coordinación en la clase Usuario (obtener_plan_activo(), comprar_plan(), cancelar_plan()) para un flujo de servicios completo. Asumió la tarea de diseñar los métodos de reporte (como visualizar_todos_los_usuarios()). (US01, US03, US04, US05)
+
+ - Se enfocó en la Gestión de Planes y Suscripciones, creando el CRUD de Suscripciones y los métodos de coordinación en la clase Usuario (obtener_plan_activo(), comprar_plan(), cancelar_plan()) para un flujo de servicios completo. 
+- Asumió la tarea de diseñar los métodos de reporte (como visualizar_todos_los_usuarios()). (US01, US03, US04, US05)
 
 
 ### Acuerdos:
