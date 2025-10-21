@@ -14,7 +14,7 @@ _Home - Producto - Servicios - Precios - Contacto_
 
 
 # Backend
-## Planiicación del E-commerce
+## Planificación del E-commerce
 
 Se propone desarrollar un ecommerce de planes de suscripción, con los siguientes módulos incluidos:
 
